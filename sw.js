@@ -1,5 +1,5 @@
 // Keeps the app usable without the internet. Photos and fonts come from the phone once saved; everything else is asked for first.
-const NAME = 'shunamal-8d9e7a9a57';
+const NAME = 'shunamal-5560def5ab';
 const CORE = ["./","admin.js","app.css","app.js","en.js","extra.js","food.js","gifts.js","legal.js","light.css","manifest.webmanifest","native.css","photos.js","pics.js","places.js","play.js","prayer.js","pwa.js","qr.js","quiz.js","ramadan.js","steps.js","weather.js","content.json","icon-180.png","photos/n5_4.jpg","fonts/almarai-arabic-400-normal.woff2","fonts/almarai-arabic-700-normal.woff2","fonts/almarai-latin-400-normal.woff2","fonts/almarai-latin-700-normal.woff2","fonts/baloo-bhaijaan-2-arabic-600-normal.woff2","fonts/baloo-bhaijaan-2-arabic-800-normal.woff2","fonts/baloo-bhaijaan-2-latin-600-normal.woff2","fonts/baloo-bhaijaan-2-latin-800-normal.woff2"];
 self.addEventListener('install', e => e.waitUntil(caches.open(NAME).then(c => c.addAll(CORE.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('shunamal-') && k != NAME && k != 'shunamal-photos').map(k => caches.delete(k)))).then(() => self.clients.claim())));
@@ -10,5 +10,5 @@ self.addEventListener('fetch', e => {
     e.respondWith(caches.match(e.request).then(m => m || fetch(e.request).then(a => { if (a.ok) { const b = a.clone(); caches.open('shunamal-photos').then(c => c.put(e.request, b)); } return a; })));
     return;
   }
-  e.respondWith(fetch(e.request).then(a => { if (a.ok) { const b = a.clone(); caches.open(NAME).then(c => c.put(e.request, b)); } return a; }).catch(() => caches.match(e.request, { ignoreSearch: true }).then(m => m || (e.request.mode == 'navigate' ? caches.match('./') : Response.error()))));
+  e.respondWith(fetch(u.href, { cache: 'no-cache' }).then(a => { if (a.ok) { const b = a.clone(); caches.open(NAME).then(c => c.put(e.request, b)); } return a; }).catch(() => caches.match(e.request, { ignoreSearch: true }).then(m => m || (e.request.mode == 'navigate' ? caches.match('./') : Response.error()))));
 });
