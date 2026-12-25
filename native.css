@@ -1,0 +1,18 @@
+@font-face{font-family:"Baloo Bhaijaan 2";font-weight:600;font-display:swap;src:url(fonts/baloo-bhaijaan-2-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Baloo Bhaijaan 2";font-weight:600;font-display:swap;src:url(fonts/baloo-bhaijaan-2-arabic-600-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Baloo Bhaijaan 2";font-weight:800;font-display:swap;src:url(fonts/baloo-bhaijaan-2-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Baloo Bhaijaan 2";font-weight:800;font-display:swap;src:url(fonts/baloo-bhaijaan-2-arabic-800-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Almarai";font-weight:400;font-display:swap;src:url(fonts/almarai-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Almarai";font-weight:400;font-display:swap;src:url(fonts/almarai-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Almarai";font-weight:700;font-display:swap;src:url(fonts/almarai-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Almarai";font-weight:700;font-display:swap;src:url(fonts/almarai-arabic-700-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+/* Fonts ship inside the app, so it opens without the internet */
+.native{--st:max(env(safe-area-inset-top,0px),var(--safe-area-inset-top,0px));--sb:max(env(safe-area-inset-bottom,0px),var(--safe-area-inset-bottom,0px))}
+.native.boxed{--st:0px;--sb:0px}
+.native header{padding-top:var(--st)}
+.native nav{padding-bottom:var(--sb)}
+.native body{padding-bottom:calc(76px + var(--sb));-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+.native #toast{bottom:calc(84px + var(--sb))}
+.nt label{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:700}.nt input[type=checkbox]{width:22px;height:22px;min-height:22px;flex:none}.nt input[type=time]{width:130px}
+.x.shr{margin-inline:10px auto;display:grid;place-items:center}.x.shr svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#addtip{position:fixed;z-index:30;inset-inline:12px;bottom:calc(88px + var(--sb));display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:18px;background:#1b4a66;color:#fff;box-shadow:0 10px 30px #0006}#addtip p{margin:0;flex:1;line-height:1.6}#addtip svg{width:20px;height:20px;vertical-align:-4px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#addtip button{min-height:44px;padding:0 18px;border:0;border-radius:22px;background:#d9694f;color:#fff;font:inherit;font-weight:700}

@@ -1,0 +1,110 @@
+(() => {
+  // src/weather.mjs
+  var RANK = { clear: 0, partly_cloudy: 1, cloudy: 2, fog: 3, drizzle: 4, rain: 5, sleet: 6, snow: 7, thunderstorm: 8 };
+  var cond = (s = "") => /thunder/.test(s) ? "thunderstorm" : /sleet/.test(s) ? "sleet" : /snow/.test(s) ? "snow" : /lightrain/.test(s) ? "drizzle" : /rain/.test(s) ? "rain" : /fog/.test(s) ? "fog" : /clearsky|fair/.test(s) ? "clear" : /partlycloudy/.test(s) ? "partly_cloudy" : "cloudy";
+  function daily(series, before = []) {
+    const D = {};
+    for (const x of series || []) {
+      const t = new Date(Date.parse(x.time) + 3 * 36e5), k = t.toISOString().slice(0, 10), h = t.getUTCHours(), i = x.data?.instant?.details || {}, n = x.data?.next_1_hours || x.data?.next_6_hours;
+      const o = D[k] || (D[k] = { hi: -99, lo: 99, p: null, w: 0, wet: "", noon: "", gap: 99, n: 0 });
+      if (Number.isFinite(i.air_temperature)) {
+        o.hi = Math.max(o.hi, i.air_temperature);
+        o.lo = Math.min(o.lo, i.air_temperature);
+        o.n++;
+      }
+      if (Number.isFinite(i.wind_speed)) o.w = Math.max(o.w, i.wind_speed * 3.6);
+      const pr = n?.details?.probability_of_precipitation;
+      if (Number.isFinite(pr)) o.p = Math.max(o.p ?? 0, pr);
+      const c = n?.summary?.symbol_code ? cond(n.summary.symbol_code) : "";
+      if (c && RANK[c] >= 4 && h >= 5 && RANK[c] > (RANK[o.wet] ?? 0)) o.wet = c;
+      if (c && Math.abs(h - 13) < o.gap) {
+        o.gap = Math.abs(h - 13);
+        o.noon = c;
+      }
+    }
+    const K = Object.keys(D).sort();
+    return K.filter((k, i) => D[k].n && (i == 0 || D[k].n >= 3)).slice(0, 8).map((k, i) => {
+      const o = D[k], b = i == 0 && before.find((x) => x[0] == k);
+      return [k, Math.round(Math.max(o.hi, b ? b[1] : -99)), Math.round(Math.min(o.lo, b ? b[2] : 99)), o.p == null ? null : Math.round(o.p), o.wet || o.noon || "cloudy", Math.round(o.w)];
+    });
+  }
+
+  // src/pwa.js
+  var ls = (k, d) => {
+    try {
+      return JSON.parse(localStorage.getItem(k)) ?? d;
+    } catch {
+      return d;
+    }
+  };
+  var put = (k, v) => {
+    try {
+      localStorage.setItem(k, JSON.stringify(v));
+    } catch {
+    }
+  };
+  var POINTS = { am: [31.954, 35.911], ir: [32.556, 35.85], ds: [31.718, 35.588], wm: [30.322, 35.48], aq: [29.532, 35.006] };
+  var get = async (u) => {
+    const a = await fetch(u);
+    if (!a.ok) throw new Error(u + " " + a.status);
+    return a.json();
+  };
+  var api = null;
+  async function weather() {
+    const c = ls("wx", null), now = Date.now();
+    if (c?.wx) api.wx(c.wx);
+    if (c && now - c.t < 3 * 36e5) return;
+    const r = {};
+    for (const [k, [lat, lon]] of Object.entries(POINTS)) {
+      r[k] = daily((await get(`https://api.met.no/weatherapi/locationforecast/2.0/complete?lat=${lat}&lon=${lon}`)).properties.timeseries, c?.wx?.r?.[k]);
+      if (!r[k].length) throw new Error("weather empty");
+    }
+    const wx = { at: new Date(now + 3 * 36e5).toISOString().slice(0, 10), r, sus: 1, src: "Weather data: MET Norway, CC BY 4.0, summarised by day." };
+    put("wx", { t: now, wx });
+    api.wx(wx);
+  }
+  async function content() {
+    const old = ls("cms", null);
+    if (old) api.cms(old);
+    const a = await fetch("content.json", { cache: "no-cache" });
+    if (!a.ok) return;
+    const d = await a.json();
+    if (+d.rev) {
+      put("cms", d);
+      api.cms(d);
+    }
+  }
+  var root = document.documentElement;
+  var app = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
+  root.classList.add("native");
+  var iphone = /iPhone|iPad|iPod/.test(navigator.userAgent) || navigator.platform == "MacIntel" && navigator.maxTouchPoints > 1;
+  function tip() {
+    if (app || !iphone || ls("tip", 0)) return;
+    const ar = api.ar(), d = document.createElement("div");
+    d.id = "addtip";
+    d.innerHTML = `<p><b>${ar ? "\u062E\u0644\u0651\u064A\u0647 \u0623\u064A\u0642\u0648\u0646\u0629 \u0639\u0644\u0649 \u0647\u0627\u062A\u0641\u0643" : "Put it on your Home Screen"}</b><br>${ar ? "\u0645\u0646 Safari \u0627\u0636\u063A\u0637 \u0632\u0631 \u0627\u0644\u0645\u0634\u0627\u0631\u0643\u0629" : "In Safari tap Share"} <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M6 11H5v10h14V11h-1"/></svg> ${ar ? '\u0648\u0628\u0639\u062F\u0647\u0627 "\u0625\u0636\u0627\u0641\u0629 \u0625\u0644\u0649 \u0627\u0644\u0634\u0627\u0634\u0629 \u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629".' : 'and then "Add to Home Screen".'}</p><button>${ar ? "\u062A\u0645\u0627\u0645" : "OK"}</button>`;
+    d.querySelector("button").onclick = () => {
+      put("tip", 1);
+      d.remove();
+    };
+    document.body.append(d);
+  }
+  window.PWA = {
+    ready(a) {
+      api = a;
+      const fresh = () => {
+        weather().catch(() => {
+        });
+        content().catch(() => {
+        });
+      };
+      fresh();
+      setTimeout(tip, 2500);
+      document.addEventListener("visibilitychange", () => {
+        if (!document.hidden) fresh();
+      });
+    }
+  };
+  if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {
+  }));
+})();

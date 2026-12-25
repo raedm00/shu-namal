@@ -1,0 +1,9 @@
+// Forecast by region, refreshed by hand or by a scheduled task. Replace the whole object. The page falls back to a "how is the weather?" picker once the dates pass.
+// r: am Amman and centre, ir Irbid and north, ds Dead Sea and valley, wm Wadi Musa and southern heights, aq Aqaba | each day: [date, high, low, rain chance %, condition, gust km/h]
+const WX={at:"2026-12-24",r:{
+am:[["2026-12-24",20,10,10,"cloudy",31],["2026-12-25",20,10,0,"clear",34],["2026-12-26",15,7,0,"clear",24],["2026-12-27",15,7,0,"clear",18],["2026-12-28",9,7,10,"drizzle",58],["2026-12-29",9,7,20,"cloudy",35],["2026-12-30",11,6,15,"cloudy",13],["2026-12-31",11,5,15,"partly_cloudy",26]],
+ir:[["2026-12-24",21,10,10,"cloudy",31],["2026-12-25",23,11,5,"clear",34],["2026-12-26",17,8,5,"clear",26],["2026-12-27",17,8,5,"clear",14],["2026-12-28",12,9,25,"drizzle",51],["2026-12-29",12,9,15,"partly_cloudy",34],["2026-12-30",13,7,0,"clear",14],["2026-12-31",14,6,15,"partly_cloudy",23]],
+ds:[["2026-12-24",25,14,10,"cloudy",24],["2026-12-25",25,14,0,"clear",18],["2026-12-26",23,14,0,"clear",16],["2026-12-27",22,13,10,"clear",13],["2026-12-28",19,14,0,"clear",34],["2026-12-29",18,13,15,"cloudy",26],["2026-12-30",18,12,5,"clear",14],["2026-12-31",19,11,5,"partly_cloudy",18]],
+wm:[["2026-12-24",22,13,10,"cloudy",27],["2026-12-25",21,11,10,"clear",26],["2026-12-26",13,6,5,"partly_cloudy",18],["2026-12-27",13,4,10,"partly_cloudy",24],["2026-12-28",8,4,0,"clear",50],["2026-12-29",6,4,20,"drizzle",24],["2026-12-30",8,4,15,"partly_cloudy",11],["2026-12-31",9,3,15,"partly_cloudy",14]],
+aq:[["2026-12-24",27,17,10,"cloudy",13],["2026-12-25",26,16,10,"cloudy",16],["2026-12-26",23,16,10,"partly_cloudy",18],["2026-12-27",22,15,10,"cloudy",11],["2026-12-28",21,14,0,"clear",29],["2026-12-29",20,14,15,"partly_cloudy",24],["2026-12-30",20,13,5,"clear",19],["2026-12-31",20,13,15,"partly_cloudy",21]]
+}};
