@@ -50,13 +50,20 @@
     return a.json();
   };
   var api = null;
+  var baked = (k) => {
+    try {
+      return WX.r[k] || [];
+    } catch {
+      return [];
+    }
+  };
   async function weather() {
     const c = ls("wx", null), now = Date.now();
     if (c?.wx) api.wx(c.wx);
     if (c && now - c.t < 3 * 36e5) return;
     const r = {};
     for (const [k, [lat, lon]] of Object.entries(POINTS)) {
-      r[k] = daily((await get(`https://api.met.no/weatherapi/locationforecast/2.0/complete?lat=${lat}&lon=${lon}`)).properties.timeseries, c?.wx?.r?.[k]);
+      r[k] = daily((await get(`https://api.met.no/weatherapi/locationforecast/2.0/complete?lat=${lat}&lon=${lon}`)).properties.timeseries, c?.wx?.r?.[k] || baked(k));
       if (!r[k].length) throw new Error("weather empty");
     }
     const wx = { at: new Date(now + 3 * 36e5).toISOString().slice(0, 10), r, sus: 1, src: "Weather data: MET Norway, CC BY 4.0, summarised by day." };
