@@ -1,6 +1,6 @@
 // Privacy policy, intellectual property and terms of use. Shown inside the app and built into the phone app's privacy.html.
 // {O} = owner, {C} = contact line, {W} = WhatsApp orders are on
-const LEGAL={at:['25 كانون الأول 2026','25 December 2026'],priv:[['سياسة الخصوصية',[
+const LEGAL={at:['26 كانون الأول 2026','26 December 2026'],priv:[['سياسة الخصوصية',[
 ['باختصار','ما بنطلب منك حساب، وما بنتتبّعك، وما بنبيع بياناتك. أغلب اللي بتسجّله بيضل على جهازك.'],
 ['مين المسؤول','تطبيق "شو نعمل اليوم؟" بيديره {O}. {C}'],
 ['شو بينحفظ على جهازك فقط','المفضلة، واللغة، والمنطقة والمدينة، وتقدّم قراءة القرآن، وإعدادات التذكير، وأسماء لاعبين المسابقة وإجاباتهم ونقاطهم، ومحتوى كود QR وإنت بتعمله. هاي المعلومات ما بتوصلنا. ممكن النسخ الاحتياطي لهاتفك ينسخها لحسابك.'],
@@ -72,3 +72,16 @@ use:[['شروط الاستخدام',[
 ['Advertising','Adverts are marked as such. The advertiser is responsible for the offer and service.'],
 ['Our liability','The app is provided as is, and we do not guarantee that it will run without interruption or error. As far as the law allows, we are not liable for harm from a decision based only on its information. Nothing here removes rights that cannot be waived.'],
 ['Changes and law','We may change the app or these terms and will update the date above. The laws and courts of the Hashemite Kingdom of Jordan apply. If the Arabic and English texts differ, the Arabic text applies. {C}']]]]};
+// Where the quiz has nicknames and rankings (window.QURL), these texts take the place of the ones with the same title.
+const LEGAL_ONLINE=()=>{const T={
+'باختصار':t=>t.replace('ما بنطلب منك حساب','ما بنطلب منك حساب بإيميل أو رقم'),
+'شو بينحفظ على جهازك فقط':t=>t.replace('وأسماء لاعبين المسابقة وإجاباتهم ونقاطهم، ',''),
+'In short':t=>t.replace('You need no account','You need no account with an email or phone number'),
+'Kept only on your device':t=>t.replace("quiz players' names, answers and points, ",''),
+'الأطفال':t=>t.replace('خلّي اسم اللاعب بالمسابقة اسم دلع','خلّي اسم اللاعب بالمسابقة اسم دلع، لأنه بيظهر لكل المشاركين، ويشاركوا بموافقة ولي الأمر'),
+'Children':t=>t.replace('Use a nickname in the quiz','Use a nickname in the quiz, because all players can see it, and join with a parent\'s permission'),
+'مسابقة رمضان':()=>'المسابقة مجانية وللمتعة والفايدة، وما فيها جوائز حاليًا، والنقاط ما إلها قيمة مالية. الإجابة الأولى بتنحسب، والترتيب حسب النقاط. ممنوع الأسماء المسيئة أو أسماء ناس ثانيين أو أرقام الهواتف. أي مشارك بيقدر يبلّغ عن اسم، وبنخفي أو بنحذف المخالف. إذا صار في جوائز، بننشر قبلها شروط خاصة: مين بيشارك، والمدة، والجائزة، والجهة الراعية، وطريقة الاختيار. وما بناخذ مقابل للمشاركة. Apple وGoogle ما إلهم علاقة بالمسابقة.',
+'Ramadan quiz':()=>'The quiz is free, for fun and learning, and currently has no prizes. Points have no money value. The first answer counts and the ranking follows the points. Offensive names, other people\'s names and phone numbers are not allowed. Any player can report a name, and we hide or delete names that break the rules. If prizes are added, we will first publish separate rules: who can enter, dates, the prize, the sponsor and how winners are chosen. We will not charge for entry. Apple and Google are not involved in the quiz.'};
+for(const k of['priv','use'])for(const l of LEGAL[k]){for(const s of l[1])if(T[s[0]]){const n=T[s[0]](s[1]);if(n==s[1])throw new Error('legal text changed: '+s[0]);s[1]=n}}
+LEGAL.priv[0][1].splice(3,0,['المشاركة بالمسابقة','المشاركة اختيارية. إذا شاركت، بينحفظ على خادم المسابقة: الاسم المستعار، والمدينة إذا اخترتها، وإجاباتك ونقاطك ووقتها. الاسم والمدينة والنقاط بيشوفهم كل المشاركين. ما بنطلب اسمك الحقيقي ولا إيميلك ولا رقمك. ولمنع التسجيل الوهمي بنحفظ بصمة مشفّرة من عنوان الإنترنت، وبتنحذف بعد يوم تقريبًا. الخادم عند شركة Cloudflare وممكن يكون خارج الأردن. زر «حذف مشاركتي» بصفحة المسابقة بيحذف الاسم والإجابات والنقاط فورًا.']);
+LEGAL.priv[1][1].splice(3,0,['Joining the quiz','Joining is optional. If you join, the quiz server keeps your nickname, your city if you choose one, your answers, your points and their time. All players can see the nickname, city and points. We do not ask for your real name, email or phone number. To stop fake sign-ups we keep a scrambled mark made from the internet address, and delete it after about a day. The server is run by Cloudflare and may be outside Jordan. "Delete me" on the quiz page removes the name, answers and points at once.'])};
