@@ -530,7 +530,7 @@ const keep=()=>window.claude?.hot?.snapshot?.(()=>S),draw=()=>{track();controls(
 const pkey=()=>S.v=='cook'?'cook:'+S.kt:S.v=='ev'?'ev:'+S.ec:S.v=='legal'?'legal:'+LG:S.v=='play'?'play:'+(S.pg||''):S.v=='prog'?'prog:'+(S.ng||''):S.v=='club'?'club:'+(S.ct||''):S.v=='gift'?'gift:'+(S.gp||''):S.v=='home'?(x=>x=='||'?'home':'home:'+x)([S.t,S.c,S.k].join('|')):S.v;
 let HS=[],HC=null,HB=false;const topY=()=>document.querySelector('main').offsetTop,snap=()=>({k:pkey(),s:{...S},lg:LG,y:0});
 const track=()=>{const k=pkey();if(HC&&HC.k!=k&&!HB){if(k=='home')HS=[];else{HS.push(HC);if(HS.length>40)HS.shift();if(window.PWA)try{history.pushState(null,'')}catch{}}}const y=HC&&HC.k==k?HC.y:0;HC=snap();HC.y=y;
-const b=$('bk');b.hidden=k=='home';b.className=S.v;b.innerHTML=k=='home'?'':`<button data-back aria-label="${tr_('رجوع للصفحة السابقة','Back to the previous page')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>${tr_('رجوع','Back')}</button>`};
+const b=$('bk');b.hidden=k=='home';b.className='b-'+S.v;b.innerHTML=k=='home'?'':`<button data-back aria-label="${tr_('رجوع للصفحة السابقة','Back to the previous page')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>${tr_('رجوع','Back')}</button>`};
 const goBack=()=>{if(pkey()=='home'&&!HS.length)return false;const p=HS.pop();HB=true;if(p){Object.assign(S,p.s);LG=p.lg}else{S={...S,...Z,...ZC,v:'home',kt:''}}$('q').value=S.q;max=Math.max(24,p?.m||24);draw();HB=false;scrollTo(0,p?p.y:0);return true};
 document.addEventListener('click',()=>{if(HC){HC.y=scrollY;HC.m=max}},true);
 if(window.PWA)addEventListener('popstate',()=>{if($('dlg').open){$('dlg').close();history.pushState(null,'');return}goBack()});
