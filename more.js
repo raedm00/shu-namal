@@ -3,6 +3,7 @@
 // log: news about the app itself. v: view to open, s: choices to set in that view.
 const MORE={
 log:[
+{"id":"l261227c","d":"2026-12-27","v":"gift","a":["هدية لكل مناسبة لحالها","ترتيب جديد و44 فكرة جديدة: للبيبي، للعروسين، للبيت الجديد، وللجد والجدة."],"e":["A gift page for every occasion","A new order and 44 new ideas: for babies, newlyweds, new homes and grandparents."]},
 {"id":"l261227a","d":"2026-12-27","v":"cook","s":{"kt":"f"},"a":["18 وصفة غربية مفصّلة","باستا وستيك وفاهيتا وبراونيز، ومع كل خطوة وقتها."],"e":["18 detailed Western recipes","Pasta, steak, fajitas and brownies, with a time for every step."]},
 {"id":"l261227b","d":"2026-12-27","v":"ram","a":["زينة رمضان من شغل إيدكم","6 أفكار بالرسومات خطوة بخطوة، بقسم رمضان."],"e":["Handmade Ramadan decorations","6 ideas with a drawing for every step, in the Ramadan section."]},
 {"id":"l261226a","d":"2026-12-26","v":"know","a":["تحدي المعلومات","5 مراحل بمؤقت 10 ثوانٍ، من «لسا بسخّن» لـ«الوحش»."],"e":["Knowledge challenge","5 stages with a 10-second timer, from warming up to the beast."]}
@@ -17,7 +18,7 @@ play:[
 {"id":"t2612272","add":"2026-12-27","k":"g","pl":"b","age":6,"min":15,"n":3,"art":"cards","a":["كمّل القصة","كل واحد جملة، والقصة بتكبر."],"e":["Finish the story","One sentence each, and the story grows."],"mt":[],"me":[],"as":["اقعدوا بدائرة، والأصغر بيبلّش بجملة: «كان في مرة...»","اللي بعده بيضيف جملة وحدة بس","كل واحد لازم يستعمل آخر كلمة من جملة اللي قبله","اللي بيطوّل أكثر من 10 ثوانٍ بيخسر دوره","بعد 5 جولات، الأكبر بيحكي النهاية","سجّلوا القصة بصوتكم واسمعوها سوا"],"es":["Sit in a circle and let the youngest start: \"Once upon a time...\"","The next person adds one sentence only","Each sentence must use the last word of the one before","Take longer than 10 seconds and you miss a turn","After 5 rounds, the eldest tells the ending","Record the story and listen to it together"],"ta":"","te":""}
 ],
 gifts:[
-{"id":"g2612271","add":"2026-12-27","to":"mfwhortn","oc":"xek","k":"m","art":"soup","a":["مرطبان شوربة جاهزة","طبقات حلوة، وعشا دافي بالشتا."],"e":["Soup mix in a jar","Pretty layers, and a warm winter dinner."],"as":["جيب مرطبان نظيف وناشف سعة لتر","رتّب طبقات: عدس، برغل، شعيرية، وبالآخر بهارات بكيس صغير","اكتب على بطاقة: «ضيف لتر ونص ميّ وملح، واغليها 30 دقيقة»","اكتب المكونات وتاريخ التعبئة، حتى ينتبه اللي عنده حساسية قمح"],"es":["Take a clean, dry one-litre jar","Layer lentils, bulgur and vermicelli, with the spices in a small bag on top","Write on a card: \"Add a litre and a half of water and salt, and simmer for 30 minutes\"","Write the ingredients and the date, so anyone who can't eat wheat will know"]}
+{"id":"g2612271","add":"2026-12-27","to":"mfwhortn","oc":"x","h":"p","k":"m","art":"soup","a":["مرطبان شوربة جاهزة","طبقات حلوة، وعشا دافي بالشتا."],"e":["Soup mix in a jar","Pretty layers, and a warm winter dinner."],"as":["جيب مرطبان نظيف وناشف سعة لتر","رتّب طبقات: عدس، برغل، شعيرية، وبالآخر بهارات بكيس صغير","اكتب على بطاقة: «ضيف لتر ونص ميّ وملح، واغليها 30 دقيقة»","اكتب المكونات وتاريخ التعبئة، حتى ينتبه اللي عنده حساسية قمح"],"es":["Take a clean, dry one-litre jar","Layer lentils, bulgur and vermicelli, with the spices in a small bag on top","Write on a card: \"Add a litre and a half of water and salt, and simmer for 30 minutes\"","Write the ingredients and the date, so anyone who can't eat wheat will know"]}
 ],
 clubs:[
 ]

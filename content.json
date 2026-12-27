@@ -1,14 +1,27 @@
 {
- "rev": 1798395762,
+ "rev": 1798404843,
  "app": {
-  "v": 39,
-  "n": "2.22.1",
+  "v": 40,
+  "n": "2.23.0",
   "u": ""
  },
  "only": [
   "events"
  ],
  "log": [
+  {
+   "id": "l261227c",
+   "d": "2026-12-27",
+   "v": "gift",
+   "a": [
+    "هدية لكل مناسبة لحالها",
+    "ترتيب جديد و44 فكرة جديدة: للبيبي، للعروسين، للبيت الجديد، وللجد والجدة."
+   ],
+   "e": [
+    "A gift page for every occasion",
+    "A new order and 44 new ideas: for babies, newlyweds, new homes and grandparents."
+   ]
+  },
   {
    "id": "l261227a",
    "d": "2026-12-27",
@@ -1195,7 +1208,8 @@
    "id": "g2612271",
    "add": "2026-12-27",
    "to": "mfwhortn",
-   "oc": "xek",
+   "oc": "x",
+   "h": "p",
    "k": "m",
    "art": "soup",
    "a": [

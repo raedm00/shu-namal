@@ -34,7 +34,7 @@ const rule = {
     if (!Array.isArray(x.i) || x.i.length < 3 || !x.i.every(q => ING[q[0]] && q[1] > 0)) say(x, 'i: use only the names in ING of food.js');
   },
   play(x) { if (!['m', 'g'].includes(x.k) || !['i', 'o', 'b'].includes(x.pl) || !(x.age >= 1) || !(x.min > 0) || !(x.n >= 1)) say(x, 'k, pl, age, min or n'); if (!str(x.a, 2) || !str(x.e, 2) || !str(x.as, 3) || !str(x.es, 3) || x.as.length != x.es.length || !Array.isArray(x.mt) || !Array.isArray(x.me) || x.mt.length != x.me.length) say(x, 'texts'); if (x.k == 'm' && !(x.ta && x.te)) say(x, 'a toy needs a safety note (ta, te)'); },
-  gifts(x) { if (!only(x.to, 'mfwhgbyrton') || !only(x.oc, 'esjyvkuxazd') || !['b', 'm', 'x'].includes(x.k)) say(x, 'to, oc or k'); if (!str(x.a, 2) || !str(x.e, 2) || x.a.length != x.e.length || !str(x.as, 2) || !str(x.es, 2) || x.as.length != x.es.length) say(x, 'texts'); },
+  gifts(x) { if (!only(x.to, 'mfwhgbyrton') || !/^[esjyvkuxazd]$/.test(x.oc || '') || (x.oc == 'x' ? !/^[wmcothp]$/.test(x.h || '') : 'h' in x) || !['b', 'm', 'x'].includes(x.k)) say(x, 'to, oc (exactly one occasion), h (only with oc x: w m c o t h p) or k'); if (!str(x.a, 2) || !str(x.e, 2) || x.a.length != x.e.length || !str(x.as, 2) || !str(x.es, 2) || x.as.length != x.es.length) say(x, 'texts'); },
   clubs(x) { if (!['q', 's', 'm'].includes(x.ty) || !['f', 'p'].includes(x.fee) || !['w', 's', 'y'].includes(x.se)) say(x, 'ty, fee or se'); if (!Array.isArray(x.a) || x.a.length != 7 || !Array.isArray(x.e) || x.e.length != 7 || !x.a[0] || !x.a[2] || !x.a[5]) say(x, 'texts: 7 in a and in e'); if (!x.id.startsWith('c')) say(x, 'the id must start with c'); if (x.ph && !/^\d{8,12}$/.test(x.ph)) say(x, 'ph'); },
 };
 for (const k in rule) {
