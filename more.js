@@ -3,6 +3,7 @@
 // log: news about the app itself. v: view to open, s: choices to set in that view.
 const MORE={
 log:[
+{"id":"l261228c","d":"2026-12-28","v":"know","a":["صار للتطبيق صوت","نغمات خفيفة لما تختار، وأصوات للصح والغلط بالتحدي. بتسكّرها من زر السماعة فوق."],"e":["The app has sounds","Soft tones when you tap, and right or wrong sounds in the challenge. Turn them off with the speaker button at the top."]},
 {"id":"l261228b","d":"2026-12-28","v":"prog","a":["وين ما كنت، شو في حواليك","التطبيق بيعرف دولتك وبيعرضلك أماكنها. 51 مكان جديد بالخليج ومصر."],"e":["Wherever you are","The app finds your country and shows its places. 51 new ones in the Gulf and Egypt."]},
 {"id":"l261228a","d":"2026-12-28","v":"prog","s":{"ng":"ws"},"a":["ورش وأشغال يدوية","25 مكان لتجربوا الفخار والفسيفساء والرسم والخط والطبخ، من إربد للعقبة."],"e":["Workshops and crafts","25 places to try pottery, mosaic, painting, calligraphy and cooking, from Irbid to Aqaba."]},
 {"id":"l261227c","d":"2026-12-27","v":"gift","a":["هدية لكل مناسبة لحالها","ترتيب جديد و44 فكرة جديدة: للبيبي، للعروسين، للبيت الجديد، وللجد والجدة."],"e":["A gift page for every occasion","A new order and 44 new ideas: for babies, newlyweds, new homes and grandparents."]},

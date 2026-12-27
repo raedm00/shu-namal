@@ -1,14 +1,27 @@
 {
- "rev": 1798409703,
+ "rev": 1798410517,
  "app": {
-  "v": 42,
-  "n": "2.25.0",
+  "v": 43,
+  "n": "2.26.0",
   "u": ""
  },
  "only": [
   "events"
  ],
  "log": [
+  {
+   "id": "l261228c",
+   "d": "2026-12-28",
+   "v": "know",
+   "a": [
+    "صار للتطبيق صوت",
+    "نغمات خفيفة لما تختار، وأصوات للصح والغلط بالتحدي. بتسكّرها من زر السماعة فوق."
+   ],
+   "e": [
+    "The app has sounds",
+    "Soft tones when you tap, and right or wrong sounds in the challenge. Turn them off with the speaker button at the top."
+   ]
+  },
   {
    "id": "l261228b",
    "d": "2026-12-28",
