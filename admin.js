@@ -10,7 +10,7 @@ function cmsApply(){for(const k in ARR){const o=CMS[k],B=BASE[k],ids=new Set(B.m
 for(const k in ARR)for(const x of ARR[k])if(/^[\w-]+$/.test(x.pk||'')&&(PHOTOS[x.pk]||Array.isArray(x.cr))){PICS[x.id]=x.pk;if(x.cr){MPH.add(x.pk);PHOTOS[x.pk]=PHOTOS[x.pk]||x.cr.map(v=>/^\s*javascript:/i.test(v)?'':String(v))}}
 for(const p of PLACES){const e=p.en||[],b=BEN[p.id]||[];EN[p.id]=[e[0]||b[0]||p.n,e[1]||b[1]||p.d,e[2]||b[2]||p.about,e[3]||b[3]||p.best,e[4]||b[4]||p.bring,e[5]?.length?e[5]:b[5]||p.s]}
 for(const k of['recipes','play','gifts','clubs','events'])for(const x of ARR[k])if(!x.e)x.e=x.a;
-ADS.splice(0,1e9,...Object.values(CMS.ads).filter(Boolean))}
+ADS.splice(0,1e9,...Object.values(CMS.ads).filter(Boolean));cset()}
 cmsApply();
 // The page itself, rebuilt with the current content. Keep in step with build.js, which writes index.html from the same function.
 const SHELL=c=>`<!DOCTYPE html>
@@ -24,6 +24,7 @@ const SHELL=c=>`<!DOCTYPE html>
 <header><div class="in"><div class="lg"><button id="ab" data-view="adm" hidden></button> <button id="lang"></button></div><p id="gr"></p><h1 id="h1">شو نعمل اليوم؟</h1><p id="sub">أفكار وطلعات وسفرات تناسبك وتناسب أهلك</p><div class="gos"><button id="pick" data-pick>اختارلي</button><button id="go">فاجئني بفكرة</button></div></div>
 <img id="hero" alt=""></header>
 <main>
+<div id="bk" hidden></div>
 <div id="home" class="in"><div id="rb"></div><div id="loc"></div><h2 id="t1"></h2><div class="who" id="who"></div><div id="where"></div><div class="kinds" id="kinds"></div>
 <div class="two"><input id="q" type="search"><button id="ft" aria-expanded="false" aria-controls="fil"></button></div>
 <div id="fil" hidden><div id="groups"></div></div></div>
@@ -32,5 +33,5 @@ const SHELL=c=>`<!DOCTYPE html>
 <nav><div id="nav"></div></nav>
 <dialog id="dlg" aria-labelledby="dt"></dialog>
 <script type="application/json" id="cms">${JSON.stringify(c).replace(/</g,'\\u003c')}<\/script>
-<script src="places.js"><\/script><script src="en.js"><\/script><script src="photos.js"><\/script><script src="pics.js"><\/script><script src="extra.js"><\/script><script src="ramadan.js"><\/script><script src="prayer.js"><\/script><script src="weather.js"><\/script><script src="food.js"><\/script><script src="play.js"><\/script><script src="steps.js"><\/script><script src="gifts.js"><\/script><script src="more.js"><\/script><script src="qr.js"><\/script><script src="quiz.js"><\/script><script src="legal.js"><\/script><script src="admin.js"><\/script><script src="app.js"><\/script>
+<script src="places.js"><\/script><script src="en.js"><\/script><script src="photos.js"><\/script><script src="pics.js"><\/script><script src="extra.js"><\/script><script src="ramadan.js"><\/script><script src="prayer.js"><\/script><script src="weather.js"><\/script><script src="food.js"><\/script><script src="play.js"><\/script><script src="steps.js"><\/script><script src="gifts.js"><\/script><script src="more.js"><\/script><script src="countries.js"><\/script><script src="qr.js"><\/script><script src="quiz.js"><\/script><script src="legal.js"><\/script><script src="admin.js"><\/script><script src="app.js"><\/script>
 </body></html>`;

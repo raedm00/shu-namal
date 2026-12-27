@@ -320,7 +320,7 @@ const PEN={
 "p15":["Treasures of Madaba","The sites, transport and lunch",["Morning: Madaba mosaics","Midday: family lunch","Afternoon: Mount Nebo at sunset"],""],
 "p16":["Downtown food tour","Breakfast, a snack, knafeh and transport inside Amman",["Morning: hummus and falafel at Hashem","Midday: the markets and the Roman Theatre","Afternoon: a falafel sandwich on Rainbow Street","Evening: knafeh at Habibah"],""]
 };
-const CITY_EN={"عُمان":"Oman","البوسنة":"Bosnia","المغرب":"Morocco","الزرقاء":"Zarqa",
+const CITY_EN={"الكويت":"Kuwait","البحرين":"Bahrain","عُمان":"Oman","البوسنة":"Bosnia","المغرب":"Morocco","الزرقاء":"Zarqa",
 "بالبيت":"At home",
 "عمّان":"Amman",
 "جرش":"Jerash",
