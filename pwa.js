@@ -101,7 +101,7 @@
   var app = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
   root.classList.add("native");
   var tint = () => {
-    const h = document.querySelector("header"), m = document.querySelector("meta[name=theme-color]"), c = h && h.offsetHeight && h.getBoundingClientRect().bottom > 40 ? root.classList.contains("ngt") ? "#708dc9" : "#15133a" : getComputedStyle(document.body).backgroundColor;
+    const h = document.querySelector("header"), m = document.querySelector("meta[name=theme-color]"), c = h && h.offsetHeight && h.getBoundingClientRect().bottom > 40 ? root.classList.contains("pch") ? "#708dc9" : "#15133a" : getComputedStyle(document.body).backgroundColor;
     if (m && m.content != c) m.content = c;
   };
   addEventListener("scroll", tint, { passive: true });
