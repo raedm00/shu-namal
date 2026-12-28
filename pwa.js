@@ -115,11 +115,13 @@
     const ar = api.ar(), d = document.createElement("div");
     d.id = "addtip";
     d.innerHTML = `<p><b>${ar ? "\u062E\u0644\u0651\u064A\u0647 \u0623\u064A\u0642\u0648\u0646\u0629 \u0639\u0644\u0649 \u0647\u0627\u062A\u0641\u0643" : "Put it on your Home Screen"}</b><br>${ar ? "\u0645\u0646 Safari \u0627\u0636\u063A\u0637 \u0632\u0631 \u0627\u0644\u0645\u0634\u0627\u0631\u0643\u0629" : "In Safari tap Share"} <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M6 11H5v10h14V11h-1"/></svg> ${ar ? '\u0648\u0628\u0639\u062F\u0647\u0627 "\u0625\u0636\u0627\u0641\u0629 \u0625\u0644\u0649 \u0627\u0644\u0634\u0627\u0634\u0629 \u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629".' : 'and then "Add to Home Screen".'}</p><button>${ar ? "\u062A\u0645\u0627\u0645" : "OK"}</button>`;
-    d.querySelector("button").onclick = () => {
-      put("tip", 1);
+    const bye = (e) => {
+      e.preventDefault();
       d.remove();
-    };
-    document.body.append(d);
+    }, b = d.querySelector("button");
+    for (const t of ["click", "touchend", "pointerup"]) b.addEventListener(t, bye);
+    document.getElementById("home").prepend(d);
+    put("tip", 1);
   }
   window.PWA = {
     city: (k, lat, lon, off) => cityForecast(get, ls, put, k, lat, lon, off),
