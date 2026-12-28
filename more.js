@@ -3,6 +3,7 @@
 // log: news about the app itself. v: view to open, s: choices to set in that view.
 const MORE={
 log:[
+{"id":"l261228g","d":"2026-12-28","v":"wx","a":["الصلاة والطقس حسب دولتك","اختار دولتك، وبتطلعلك مواعيد الصلاة وطقس مدنها، والتذكير بيمشي على توقيتها."],"e":["Prayer times and weather for your country","Choose your country to get its prayer times and city weather. Reminders follow its clock."]},
 {"id":"l261228f","d":"2026-12-28","v":"home","a":["ألوان جديدة وأوضح","ألوان فرايحية لكل قسم، وعناوين أكبر، بالوضع الفاتح والليلي."],"e":["New, brighter colours","A cheerful colour for each section and bigger headings, in light and dark mode."]},
 {"id":"l261228e","d":"2026-12-28","v":"prog","a":["فلسطين من عكا للخليل","40 مكان جديد: أسواق وجوامع ومتاحف وورش وحدائق وألعاب."],"e":["Palestine from Acre to Hebron","40 new places: markets, mosques, museums, workshops, parks and games."]},
 {"id":"l261228d","d":"2026-12-28","v":"prog","a":["لبنان وسوريا أكبر","55 مكان جديد: غابات وشلالات وقلاع وأسواق وحدائق وصالات لعب."],"e":["More of Lebanon and Syria","55 new places: forests, waterfalls, castles, markets, parks and play halls."]},

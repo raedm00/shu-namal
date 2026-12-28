@@ -487,5 +487,6 @@ const PHOTOS={
 "sea_6":["Lunaloop", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Jordan_Beach.jpg", "Jordan Beach"],
 "vrob_0":["Alexey82kr", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:2018_%EB%8C%80%EC%A0%84%EB%A1%9C%EB%B4%87%EC%9C%B5%ED%95%A9%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C_2.jpg", "2018 대전로봇융합페스티벌 2"],
 "evrun_3":["Jordiferrer", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Cursa_P%C3%A0lcam_2017_Barcelona.jpg", "Cursa Pàlcam 2017 Barcelona"],
-"n5_4":["Ibrahim nabeel salah", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0", "https://commons.wikimedia.org/wiki/File:Amman_Skyline_at_Sunset_-_Jordan.jpg", "Amman Skyline at Sunset - Jordan (colours and sky edited / معدّلة الألوان والسما)"]
+"n5_4":["Ibrahim nabeel salah", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0", "https://commons.wikimedia.org/wiki/File:Amman_Skyline_at_Sunset_-_Jordan.jpg", "Amman Skyline at Sunset - Jordan (colours and sky edited / معدّلة الألوان والسما)"],
+"cover":["Ibrahim nabeel salah", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0", "https://commons.wikimedia.org/wiki/File:Amman_Skyline_at_Sunset_-_Jordan.jpg", "Amman Skyline at Sunset - Jordan (redrawn / رسم مبني على الصورة)"]
 };

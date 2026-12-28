@@ -1,14 +1,27 @@
 {
- "rev": 1798442213,
+ "rev": 1798443230,
  "app": {
-  "v": 52,
-  "n": "2.30.3",
+  "v": 53,
+  "n": "2.31.0",
   "u": ""
  },
  "only": [
   "events"
  ],
  "log": [
+  {
+   "id": "l261228g",
+   "d": "2026-12-28",
+   "v": "wx",
+   "a": [
+    "الصلاة والطقس حسب دولتك",
+    "اختار دولتك، وبتطلعلك مواعيد الصلاة وطقس مدنها، والتذكير بيمشي على توقيتها."
+   ],
+   "e": [
+    "Prayer times and weather for your country",
+    "Choose your country to get its prayer times and city weather. Reminders follow its clock."
+   ]
+  },
   {
    "id": "l261228f",
    "d": "2026-12-28",

@@ -2,10 +2,10 @@
   // src/weather.mjs
   var RANK = { clear: 0, partly_cloudy: 1, cloudy: 2, fog: 3, drizzle: 4, rain: 5, sleet: 6, snow: 7, thunderstorm: 8 };
   var cond = (s = "") => /thunder/.test(s) ? "thunderstorm" : /sleet/.test(s) ? "sleet" : /snow/.test(s) ? "snow" : /lightrain/.test(s) ? "drizzle" : /rain/.test(s) ? "rain" : /fog/.test(s) ? "fog" : /clearsky|fair/.test(s) ? "clear" : /partlycloudy/.test(s) ? "partly_cloudy" : "cloudy";
-  function daily(series, before = []) {
+  function daily(series, before = [], off = 3) {
     const D = {};
     for (const x of series || []) {
-      const t = new Date(Date.parse(x.time) + 3 * 36e5), k = t.toISOString().slice(0, 10), h = t.getUTCHours(), i = x.data?.instant?.details || {}, n = x.data?.next_1_hours || x.data?.next_6_hours;
+      const t = new Date(Date.parse(x.time) + off * 36e5), k = t.toISOString().slice(0, 10), h = t.getUTCHours(), i = x.data?.instant?.details || {}, n = x.data?.next_1_hours || x.data?.next_6_hours;
       const o = D[k] || (D[k] = { hi: -99, lo: 99, p: null, w: 0, wet: "", noon: "", gap: 99, n: 0 });
       if (Number.isFinite(i.air_temperature)) {
         o.hi = Math.max(o.hi, i.air_temperature);
@@ -28,6 +28,34 @@
       return [k, Math.round(Math.max(o.hi, b ? b[1] : -99)), Math.round(Math.min(o.lo, b ? b[2] : 99)), o.p == null ? null : Math.round(o.p), o.wet || o.noon || "cloudy", Math.round(o.w)];
     });
   }
+  var POINTS = [["am", 31.954, 35.911], ["ir", 32.556, 35.85], ["ds", 31.718, 35.588], ["wm", 30.322, 35.48], ["aq", 29.532, 35.006]];
+  var baked = (k) => {
+    try {
+      return WX.r[k] || [];
+    } catch {
+      return [];
+    }
+  };
+  var busy = {};
+  async function forecast(api2, get2, ls2, put2) {
+    const cc = api2.cc(), key = cc == "jo" ? "wx" : "wx_" + cc, c = ls2(key, null), now = Date.now(), off = api2.off(), r = {};
+    if (c?.wx) api2.wx(c.wx);
+    if (c && now - c.t < 3 * 36e5 || busy[cc]) return;
+    const make = () => ({ at: new Date(now + off * 36e5).toISOString().slice(0, 10), r: { ...r }, sus: 1, src: "Weather data: MET Norway, CC BY 4.0, summarised by day." });
+    busy[cc] = 1;
+    try {
+      for (const [k, lat, lon] of cc == "jo" ? POINTS : api2.pts()) {
+        const d = await get2(`https://api.met.no/weatherapi/locationforecast/2.0/complete?lat=${lat}&lon=${lon}`);
+        r[k] = daily(d.properties.timeseries, c?.wx?.r?.[k] || (cc == "jo" ? baked(k) : []), off);
+        if (!r[k].length) throw new Error("weather empty");
+        if (cc != "jo" && Object.keys(r).length == 1 && !c && api2.cc() == cc) api2.wx(make());
+      }
+      put2(key, { t: now, wx: make() });
+      if (api2.cc() == cc) api2.wx(make());
+    } finally {
+      busy[cc] = 0;
+    }
+  }
 
   // src/pwa.js
   var ls = (k, d) => {
@@ -43,33 +71,13 @@
     } catch {
     }
   };
-  var POINTS = { am: [31.954, 35.911], ir: [32.556, 35.85], ds: [31.718, 35.588], wm: [30.322, 35.48], aq: [29.532, 35.006] };
   var get = async (u) => {
     const a = await fetch(u);
     if (!a.ok) throw new Error(u + " " + a.status);
     return a.json();
   };
   var api = null;
-  var baked = (k) => {
-    try {
-      return WX.r[k] || [];
-    } catch {
-      return [];
-    }
-  };
-  async function weather() {
-    const c = ls("wx", null), now = Date.now();
-    if (c?.wx) api.wx(c.wx);
-    if (c && now - c.t < 3 * 36e5) return;
-    const r = {};
-    for (const [k, [lat, lon]] of Object.entries(POINTS)) {
-      r[k] = daily((await get(`https://api.met.no/weatherapi/locationforecast/2.0/complete?lat=${lat}&lon=${lon}`)).properties.timeseries, c?.wx?.r?.[k] || baked(k));
-      if (!r[k].length) throw new Error("weather empty");
-    }
-    const wx = { at: new Date(now + 3 * 36e5).toISOString().slice(0, 10), r, sus: 1, src: "Weather data: MET Norway, CC BY 4.0, summarised by day." };
-    put("wx", { t: now, wx });
-    api.wx(wx);
-  }
+  var weather = () => forecast(api, get, ls, put);
   async function content() {
     const old = ls("cms", null);
     if (old) api.cms(old);
@@ -97,6 +105,10 @@
     document.body.append(d);
   }
   window.PWA = {
+    wx: () => {
+      if (api) weather().catch(() => {
+      });
+    },
     ready(a) {
       api = a;
       const fresh = () => {
