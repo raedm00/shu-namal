@@ -1,14 +1,27 @@
 {
- "rev": 1798439549,
+ "rev": 1798441519,
  "app": {
-  "v": 48,
-  "n": "2.29.1",
+  "v": 49,
+  "n": "2.30.0",
   "u": ""
  },
  "only": [
   "events"
  ],
  "log": [
+  {
+   "id": "l261228f",
+   "d": "2026-12-28",
+   "v": "home",
+   "a": [
+    "ألوان جديدة وأوضح",
+    "ألوان فرايحية لكل قسم، وعناوين أكبر، بالوضع الفاتح والليلي."
+   ],
+   "e": [
+    "New, brighter colours",
+    "A cheerful colour for each section and bigger headings, in light and dark mode."
+   ]
+  },
   {
    "id": "l261228e",
    "d": "2026-12-28",
