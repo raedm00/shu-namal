@@ -157,3 +157,5 @@ header .in{padding-bottom:46px}
 .dt.kkd{background:#a8326b}.dt.kre{background:#5b3ba8}.dt.kfe{background:#7a5a00}.nw{background:#d9372a}.fld i{color:#d9372a}#loc svg{stroke:var(--link)}
 :root:not(.pch) .upd{border:2px solid transparent;background:linear-gradient(#26183c,#26183c) padding-box,linear-gradient(90deg,#ffb340,#d6489b) border-box}:root:not(.pch) .upd button:not([data-nwon]){background:#f1e7ff;color:#2b1650}:root:not(.pch) .ps svg{color:#ffc22e}
 :root:not(.pch) :is(.ps,.nwb){border-color:#ff7b7d!important}.wx{background:#fff0c7}
+/* gifts: the occasion question */
+.gaskd{padding-top:20px!important}.gaskd h2{padding-inline-end:64px}.gaskd h3{margin:18px 0 0}.gask{margin-top:12px}
