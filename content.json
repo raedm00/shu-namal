@@ -1,14 +1,27 @@
 {
- "rev": 1798445342,
+ "rev": 1798445943,
  "app": {
-  "v": 57,
-  "n": "2.31.4",
+  "v": 58,
+  "n": "2.32.0",
   "u": ""
  },
  "only": [
   "events"
  ],
  "log": [
+  {
+   "id": "l261228i",
+   "d": "2026-12-28",
+   "v": "cook",
+   "a": [
+    "35 وصفة من كل المطابخ",
+    "أردني وفلسطيني وشامي ومصري وخليجي وآسيوي ومغربي وتركي وعراقي، ومع كل خطوة وقتها."
+   ],
+   "e": [
+    "35 recipes from many kitchens",
+    "Jordanian, Palestinian, Levantine, Egyptian, Gulf, Asian, Moroccan, Turkish and Iraqi, with a time for every step."
+   ]
+  },
   {
    "id": "l261228h",
    "d": "2026-12-28",

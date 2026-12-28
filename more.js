@@ -4,6 +4,7 @@
 // log: news about the app itself. v: view to open, s: choices to set in that view.
 const MORE={
 log:[
+{"id":"l261228i","d":"2026-12-28","v":"cook","a":["35 وصفة من كل المطابخ","أردني وفلسطيني وشامي ومصري وخليجي وآسيوي ومغربي وتركي وعراقي، ومع كل خطوة وقتها."],"e":["35 recipes from many kitchens","Jordanian, Palestinian, Levantine, Egyptian, Gulf, Asian, Moroccan, Turkish and Iraqi, with a time for every step."]},
 {"id":"l261228h","d":"2026-12-28","v":"home","a":["كل شي حسب دولتك","إذا فتحت التطبيق برا الأردن، الاقتراحات والأخبار و«فاجئني» من دولتك، ومعها دورات بتزبط من أي مكان."],"e":["Everything for your country","Outside Jordan, the suggestions, news and surprise ideas come from your country, plus courses that work from anywhere."]},
 {"id":"l261228g","d":"2026-12-28","v":"wx","a":["الصلاة والطقس حسب دولتك","اختار دولتك، وبتطلعلك مواعيد الصلاة وطقس مدنها، والتذكير بيمشي على توقيتها."],"e":["Prayer times and weather for your country","Choose your country to get its prayer times and city weather. Reminders follow its clock."]},
 {"id":"l261228f","d":"2026-12-28","v":"home","a":["ألوان جديدة وأوضح","ألوان فرايحية لكل قسم، وعناوين أكبر، بالوضع الفاتح والليلي."],"e":["New, brighter colours","A cheerful colour for each section and bigger headings, in light and dark mode."]},
