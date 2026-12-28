@@ -111,3 +111,8 @@ header .in{padding-bottom:46px}
 .ktl button{padding:0 0 9px;border-radius:19px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}.ktl .a{height:54px!important}.ktl b{font-size:15.5px!important;padding:0 4px}.ktl i{font-size:13px}
 .dsh{display:block;width:62px;height:62px;margin:9px auto 5px;border-radius:50%;border:3px solid #fff;box-shadow:0 3px 6px #0000002e;overflow:hidden;flex:none}.dsh img{display:block;width:100%;height:100%;object-fit:cover}
 .qk .hi{height:72px}.qk .hi img{width:60px;height:60px}
+/* no tile is left alone: 4 become 2+2, 5 become 3+2, 7 become 3+2+2, 10 become 3+3+2+2 */
+.qk.ktl,.ect{grid-template-columns:repeat(6,minmax(0,1fr))!important}.ktl button,.ect button{grid-column:span 2}
+.ktl button:nth-child(3n+1):nth-last-child(2),.ktl button:nth-child(3n+1):nth-last-child(2)~button,.ktl button:nth-child(3n+1):nth-last-child(4),.ktl button:nth-child(3n+1):nth-last-child(4)~button,.ect button:nth-child(3n+1):nth-last-child(2),.ect button:nth-child(3n+1):nth-last-child(2)~button,.ect button:nth-child(3n+1):nth-last-child(4),.ect button:nth-child(3n+1):nth-last-child(4)~button{grid-column:span 3}
+.ktl button:nth-child(3n+1):nth-last-child(2) .a,.ktl button:nth-child(3n+1):nth-last-child(2)~button .a,.ktl button:nth-child(3n+1):nth-last-child(4) .a,.ktl button:nth-child(3n+1):nth-last-child(4)~button .a{height:66px!important}
+.ktl button:only-child,.ect button:only-child{grid-column:2/span 4}
