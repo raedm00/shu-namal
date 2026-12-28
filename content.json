@@ -1,14 +1,27 @@
 {
- "rev": 1798416872,
+ "rev": 1798417660,
  "app": {
-  "v": 45,
-  "n": "2.27.0",
+  "v": 46,
+  "n": "2.28.0",
   "u": ""
  },
  "only": [
   "events"
  ],
  "log": [
+  {
+   "id": "l261228d",
+   "d": "2026-12-28",
+   "v": "prog",
+   "a": [
+    "لبنان وسوريا أكبر",
+    "55 مكان جديد: غابات وشلالات وقلاع وأسواق وحدائق وصالات لعب."
+   ],
+   "e": [
+    "More of Lebanon and Syria",
+    "55 new places: forests, waterfalls, castles, markets, parks and play halls."
+   ]
+  },
   {
    "id": "l261228c",
    "d": "2026-12-28",
