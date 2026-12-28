@@ -11,6 +11,8 @@ const bad = [], ids = new Set(), names = new Map(), isDay = d => /^\d{4}-\d\d-\d
 const say = (x, t) => bad.push(`${x && x.id || '?'}: ${t}`), str = (v, n) => Array.isArray(v) && v.length >= n && v.every(t => typeof t == 'string') && v.slice(0, Math.min(n, 2)).every(t => t.trim()), only = (v, set) => typeof v == 'string' && v && [...v].every(c => set.includes(c));
 const PH = load(here('photos.js'), 'PHOTOS'), ING = load(here('food.js'), 'ING'), CITY = load(here('en.js'), 'CITY_EN');
 const ART = 'mosque castle ruins petra desert sea hills city museum jump race ball craft book falafel shawarma salad cake cup ice fish kite blocks cards balloon mug soup rice eggs pasta pot bread sweet mansaf knafeh food lab film plant pool pyramid market cave cable wheel animals canyon gift lamp'.split(' ');
+// a step that starts with one of these words runs alongside the step before it, so only the longer of the two counts
+const total = x => { const g = []; (x.tm || []).forEach((n, i) => { if (g.length && /^(للصلصة: )?(وبهالوقت|وبنفس الوقت|وقت السلق|وقت سلق)/.test((x.as || [])[i] || '')) g[g.length - 1][1] += n; else g.push([n, 0]); }); return g.reduce((a, b) => a + Math.max(...b), 0); };
 const tomorrow = new Date(Date.now() + 27 * 36e5).toISOString().slice(0, 10), norm = s => String(s).replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[\u064B-\u0652"'«»؟?.،]/g, '').replace(/\s+/g, ' ').trim();
 const id = x => { if (!x || !/^[a-z]\w{1,24}$/.test(x.id || '') || ids.has(x.id)) say(x, 'missing or repeated id'); else ids.add(x.id); if (/[<>]/.test(JSON.stringify(x))) say(x, 'no < or > in texts'); };
 for (const v of EVENTS) {
@@ -31,7 +33,7 @@ const rule = {
   },
   recipes(x) {
     if (!only(x.ty, 'bldaufw')) say(x, 'ty'); if (x.ty && x.ty.includes('w') && !['w', 's', 'y'].includes(x.se)) say(x, 'se'); if (!str(x.a, 2) || !str(x.e, 2) || !str(x.as, 4) || !str(x.es, 4) || x.as.length != x.es.length) say(x, 'texts');
-    if (!Array.isArray(x.tm) || x.tm.length != (x.as || []).length || !x.tm.every(n => n > 0) || x.tm.reduce((a, n) => a + n, 0) != x.min) say(x, 'tm must have a time for every step and add up to min'); if (x.tip && !str(x.tip, 2)) say(x, 'tip');
+    if (!Array.isArray(x.tm) || x.tm.length != (x.as || []).length || !x.tm.every(n => n > 0) || total(x) != x.min) say(x, `tm must have a time for every step, and min must be the total ${Array.isArray(x.tm) ? total(x) : ''}`); if (x.tip && !str(x.tip, 2)) say(x, 'tip');
     if (!Array.isArray(x.i) || x.i.length < 3 || !x.i.every(q => ING[q[0]] && q[1] > 0)) say(x, 'i: use only the names in ING of food.js');
   },
   play(x) { if (!['m', 'g'].includes(x.k) || !['i', 'o', 'b'].includes(x.pl) || !(x.age >= 1) || !(x.min > 0) || !(x.n >= 1)) say(x, 'k, pl, age, min or n'); if (!str(x.a, 2) || !str(x.e, 2) || !str(x.as, 3) || !str(x.es, 3) || x.as.length != x.es.length || !Array.isArray(x.mt) || !Array.isArray(x.me) || x.mt.length != x.me.length) say(x, 'texts'); if (x.k == 'm' && !(x.ta && x.te)) say(x, 'a toy needs a safety note (ta, te)'); },
