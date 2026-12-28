@@ -5,6 +5,7 @@
 // Wording: texts speak to the user only. Never mention our own research or checking (no "we found no date", "we could not review", "last year it was", "per the last guide", "the date is an estimate"). When a date is not final set ok:0, which shows "expected date", and write what is usual ("عادة بأواخر تموز") or whom to ask.
 const MORE={
 log:[
+{"id":"l261228zz","d":"2026-12-28","v":"home","a":["التقويم الهجري","تاريخ اليوم الهجري بالرئيسية، وتقويم كامل بالمناسبات والأيام البيض، وتحويل من هجري لميلادي وبالعكس."],"e":["Hijri calendar","Today's Hijri date on the home page, a full calendar with occasions and white days, and a converter both ways."]},
 {"id":"l261228z","d":"2026-12-28","v":"ev","a":["أصناف جديدة بشو في اليوم","مناسبات وأعياد، مهرجانات وأسواق، سما وفلك، ومسير ودروب. ومنها كسوف الشمس الكبير بآب."],"e":["New kinds of events","Occasions, festivals and markets, sky watching, and hikes. Among them the big solar eclipse in August."]},
 {"id":"l261228y","d":"2026-12-28","v":"cook","a":["أكلات يمنية","زربيان وسلتة وفحسة وحنيذ وشفوت ومعصوب وبنت الصحن وغيرها، بخطواتها وأوقاتها."],"e":["Yemeni dishes","Zurbian, saltah, fahsa, haneeth, shafoot, masoub, bint al-sahn and more, step by step with times."]},
 {"id":"l261228i","d":"2026-12-28","v":"cook","a":["35 وصفة من كل المطابخ","أردني وفلسطيني وشامي ومصري وخليجي وآسيوي ومغربي وتركي وعراقي، ومع كل خطوة وقتها."],"e":["35 recipes from many kitchens","Jordanian, Palestinian, Levantine, Egyptian, Gulf, Asian, Moroccan, Turkish and Iraqi, with a time for every step."]},

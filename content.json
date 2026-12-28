@@ -1,14 +1,27 @@
 {
- "rev": 1798482213,
+ "rev": 1798489283,
  "app": {
-  "v": 76,
-  "n": "2.39.1",
+  "v": 77,
+  "n": "2.40.0",
   "u": ""
  },
  "only": [
   "events"
  ],
  "log": [
+  {
+   "id": "l261228zz",
+   "d": "2026-12-28",
+   "v": "home",
+   "a": [
+    "التقويم الهجري",
+    "تاريخ اليوم الهجري بالرئيسية، وتقويم كامل بالمناسبات والأيام البيض، وتحويل من هجري لميلادي وبالعكس."
+   ],
+   "e": [
+    "Hijri calendar",
+    "Today's Hijri date on the home page, a full calendar with occasions and white days, and a converter both ways."
+   ]
+  },
   {
    "id": "l261228z",
    "d": "2026-12-28",
