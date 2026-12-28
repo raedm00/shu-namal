@@ -101,4 +101,4 @@ footer{background:light-dark(#5b2183,#170c2b)}
 header .in{padding-bottom:46px}
 @media (min-width:760px){#hero{object-position:50% 100%}}
 
-.hi{display:grid;place-items:center;height:78px}.hi svg{width:62px;height:62px;fill:#2f1747}.hi .w{fill:#fff}.qk .wide .hi{height:76px;width:104px}
+.hi{display:grid;place-items:center;height:86px}.hi img{width:74px;height:74px;filter:drop-shadow(0 5px 5px #0000002e)}.qk .wide .hi{height:84px;width:104px}
