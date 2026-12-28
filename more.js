@@ -4,6 +4,7 @@
 // log: news about the app itself. v: view to open, s: choices to set in that view.
 const MORE={
 log:[
+{"id":"l261228z","d":"2026-12-28","v":"ev","a":["أصناف جديدة بشو في اليوم","مناسبات وأعياد، مهرجانات وأسواق، سما وفلك، ومسير ودروب. ومنها كسوف الشمس الكبير بآب."],"e":["New kinds of events","Occasions, festivals and markets, sky watching, and hikes. Among them the big solar eclipse in August."]},
 {"id":"l261228y","d":"2026-12-28","v":"cook","a":["أكلات يمنية","زربيان وسلتة وفحسة وحنيذ وشفوت ومعصوب وبنت الصحن وغيرها، بخطواتها وأوقاتها."],"e":["Yemeni dishes","Zurbian, saltah, fahsa, haneeth, shafoot, masoub, bint al-sahn and more, step by step with times."]},
 {"id":"l261228i","d":"2026-12-28","v":"cook","a":["35 وصفة من كل المطابخ","أردني وفلسطيني وشامي ومصري وخليجي وآسيوي ومغربي وتركي وعراقي، ومع كل خطوة وقتها."],"e":["35 recipes from many kitchens","Jordanian, Palestinian, Levantine, Egyptian, Gulf, Asian, Moroccan, Turkish and Iraqi, with a time for every step."]},
 {"id":"l261228h","d":"2026-12-28","v":"home","a":["كل شي حسب دولتك","إذا فتحت التطبيق برا الأردن، الاقتراحات والأخبار و«فاجئني» من دولتك، ومعها دورات بتزبط من أي مكان."],"e":["Everything for your country","Outside Jordan, the suggestions, news and surprise ideas come from your country, plus courses that work from anywhere."]},

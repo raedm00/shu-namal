@@ -17,6 +17,7 @@ for (const v of EVENTS) {
   id(v);
   if (!isDay(v.s) || !isDay(v.f) || v.f < v.s) say(v, 'dates');
   if (!['co', 'vo', 'cf', 'th', 'kd', 'cm'].includes(v.ct)) say(v, 'kind');
+  if (v.g && !['co', 'tr', 'vo', 'kd', 'cm', 'ra', 'cf', 'fa', 'th', 're', 'fe', 'sk', 'hk'].includes(v.g)) say(v, 'g'); // re occasions, fe festivals and markets, sk sky, hk hikes, ra sport
   if (v.u && !v.u.startsWith('https://')) say(v, 'link');
   if (!str(v.a, 3) || !str(v.e, 3)) say(v, 'texts');
 }

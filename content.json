@@ -1,14 +1,27 @@
 {
- "rev": 1798459991,
+ "rev": 1798460424,
  "app": {
-  "v": 65,
-  "n": "2.34.4",
+  "v": 66,
+  "n": "2.35.0",
   "u": ""
  },
  "only": [
   "events"
  ],
  "log": [
+  {
+   "id": "l261228z",
+   "d": "2026-12-28",
+   "v": "ev",
+   "a": [
+    "أصناف جديدة بشو في اليوم",
+    "مناسبات وأعياد، مهرجانات وأسواق، سما وفلك، ومسير ودروب. ومنها كسوف الشمس الكبير بآب."
+   ],
+   "e": [
+    "New kinds of events",
+    "Occasions, festivals and markets, sky watching, and hikes. Among them the big solar eclipse in August."
+   ]
+  },
   {
    "id": "l261228y",
    "d": "2026-12-28",
@@ -1148,6 +1161,699 @@
     "Ayla Red Sea Half Marathon",
     "Aqaba",
     "A seaside race in mild weather. A good goal if you start running in summer."
+   ]
+  },
+  "vr01": {
+   "id": "vr01",
+   "s": "2027-01-05",
+   "f": "2027-01-05",
+   "ok": 0,
+   "ct": "kd",
+   "g": "re",
+   "art": "mosque",
+   "cc": [
+    "jo",
+    "ps",
+    "sy",
+    "lb",
+    "eg",
+    "iq",
+    "sa",
+    "kw",
+    "bh",
+    "qa",
+    "ae",
+    "om",
+    "ma",
+    "tr",
+    "ba",
+    "uz",
+    "my"
+   ],
+   "a": [
+    "ذكرى الإسراء والمعراج",
+    "27 رجب",
+    "فرصة نحكي للأولاد قصة الرحلة وكيف انفرضت الصلاة. مش عطلة رسمية بالأردن. الموعد متوقع، والرسمي حسب رؤية الهلال.",
+    "اقرأوا أول سورة الإسراء سوا;احكوا للأولاد قصة الرحلة;دوّروا على صور المسجد الأقصى وتعرّفوا على معالمه"
+   ],
+   "e": [
+    "Isra and Miraj",
+    "27 Rajab",
+    "A chance to tell the children the story of the journey and how prayer was prescribed. Not a public holiday in Jordan. The date is expected; the official one follows the moon sighting.",
+    "Read the start of Surat Al-Isra together;Tell the children the story;Look at pictures of Al-Aqsa and learn its landmarks"
+   ]
+  },
+  "vr02": {
+   "id": "vr02",
+   "s": "2027-02-08",
+   "f": "2027-02-08",
+   "ok": 0,
+   "ct": "kd",
+   "g": "re",
+   "art": "lamp",
+   "cc": [
+    "jo",
+    "ps",
+    "sy",
+    "lb",
+    "eg",
+    "iq",
+    "sa",
+    "kw",
+    "bh",
+    "qa",
+    "ae",
+    "om",
+    "ma",
+    "tr",
+    "ba",
+    "uz",
+    "my"
+   ],
+   "a": [
+    "أول يوم رمضان",
+    "1 رمضان 1448",
+    "بيبدأ الشهر، وقسم رمضان بالتطبيق فيه الإمساكية والختمة والمسابقة اليومية. الموعد متوقع، والرسمي حسب رؤية الهلال.",
+    "جهّزوا مونة أول أسبوع;علّقوا الزينة مع الأولاد;اتفقوا على وقت للقرآن كل يوم;اختاروا عمل خير للبيت كله"
+   ],
+   "e": [
+    "First day of Ramadan",
+    "1 Ramadan 1448",
+    "The month begins. The Ramadan section of the app has the timetable, the khatma and the daily quiz. The date is expected; the official one follows the moon sighting.",
+    "Stock up for the first week;Hang the decorations with the children;Agree a daily time for Quran;Choose one good deed for the whole household"
+   ]
+  },
+  "vr03": {
+   "id": "vr03",
+   "s": "2027-03-10",
+   "f": "2027-03-12",
+   "ok": 0,
+   "ct": "kd",
+   "g": "re",
+   "art": "sweet",
+   "cc": [
+    "jo",
+    "ps",
+    "sy",
+    "lb",
+    "eg",
+    "iq",
+    "sa",
+    "kw",
+    "bh",
+    "qa",
+    "ae",
+    "om",
+    "ma",
+    "tr",
+    "ba",
+    "uz",
+    "my"
+   ],
+   "a": [
+    "عيد الفطر",
+    "1 شوال 1448",
+    "زيارات وعيديات وكعك. ممكن يكون أول يوم 9 أو 10 آذار. الموعد متوقع، والرسمي حسب رؤية الهلال.",
+    "طلّعوا زكاة الفطر قبل صلاة العيد;جهّزوا أواعي العيد والعيديات بدري;اعملوا المعمول سوا;رتّبوا مواعيد الزيارات"
+   ],
+   "e": [
+    "Eid al-Fitr",
+    "1 Shawwal 1448",
+    "Visits, Eid money and cookies. The first day may be 9 or 10 March. The date is expected; the official one follows the moon sighting.",
+    "Give zakat al-fitr before the Eid prayer;Prepare clothes and Eid money early;Bake maamoul together;Plan the visits"
+   ]
+  },
+  "vr04": {
+   "id": "vr04",
+   "s": "2027-03-21",
+   "f": "2027-03-21",
+   "ok": 1,
+   "ct": "kd",
+   "g": "re",
+   "art": "gift",
+   "a": [
+    "عيد الأم وذكرى الكرامة",
+    "21 آذار من كل سنة",
+    "يوم لأمهاتنا، وبنفس اليوم ذكرى معركة الكرامة سنة 1968. بقسم الهدايا في أفكار إلها.",
+    "خلّي الأولاد يعملوا بطاقة بإيدهم;ريّحوا أمكم من شغل البيت يوم;احكوا للأولاد عن معركة الكرامة"
+   ],
+   "e": [
+    "Mother's Day and Karama Day",
+    "21 March every year",
+    "A day for our mothers, and also the anniversary of the 1968 Battle of Karama. The gifts section has ideas for her.",
+    "Let the children make a card by hand;Give her a day off housework;Tell the children about the Battle of Karama"
+   ]
+  },
+  "vr05": {
+   "id": "vr05",
+   "s": "2027-04-16",
+   "f": "2027-04-16",
+   "ok": 1,
+   "ct": "kd",
+   "g": "re",
+   "art": "city",
+   "a": [
+    "يوم العلم الأردني",
+    "16 نيسان من كل سنة",
+    "يوم بنرفع فيه العلم على البيوت والمدارس.",
+    "ارفعوا العلم على البيت;علّموا الأولاد معنى ألوان العلم والنجمة السباعية;ارسموا العلم سوا"
+   ],
+   "e": [
+    "Jordanian Flag Day",
+    "16 April every year",
+    "The day the flag goes up on homes and schools.",
+    "Raise the flag at home;Teach the children what its colours and the seven-pointed star mean;Draw the flag together"
+   ]
+  },
+  "vr06": {
+   "id": "vr06",
+   "s": "2027-05-15",
+   "f": "2027-05-19",
+   "ok": 0,
+   "ct": "kd",
+   "g": "re",
+   "art": "mosque",
+   "cc": [
+    "jo",
+    "ps",
+    "sy",
+    "lb",
+    "eg",
+    "iq",
+    "sa",
+    "kw",
+    "bh",
+    "qa",
+    "ae",
+    "om",
+    "ma",
+    "tr",
+    "ba",
+    "uz",
+    "my"
+   ],
+   "a": [
+    "يوم عرفة وعيد الأضحى",
+    "9 لـ13 ذو الحجة 1448",
+    "عرفة متوقع السبت 15 أيار، والعيد الأحد 16 أيار. الموعد متوقع، والرسمي حسب رؤية الهلال.",
+    "صوموا يوم عرفة إذا بتقدروا;احجزوا الأضحية من مكان مرخّص بدري;كبّروا مع الأولاد;وزّعوا على الجيران والمحتاجين"
+   ],
+   "e": [
+    "Arafa and Eid al-Adha",
+    "9 to 13 Dhu al-Hijja 1448",
+    "Arafa is expected on Saturday 15 May and Eid on Sunday 16 May. The date is expected; the official one follows the moon sighting.",
+    "Fast on Arafa if you can;Book the sacrifice early from a licensed place;Say the takbeer with the children;Share with neighbours and those in need"
+   ]
+  },
+  "vr07": {
+   "id": "vr07",
+   "s": "2027-05-25",
+   "f": "2027-05-25",
+   "ok": 1,
+   "ct": "kd",
+   "g": "re",
+   "art": "city",
+   "a": [
+    "عيد الاستقلال",
+    "25 أيار من كل سنة، عطلة رسمية",
+    "يوم عطلة بيناسب طلعة عائلية بالبلد أو زيارة متحف.",
+    "ارفعوا العلم;اختاروا مكان بالأردن ما زرتوه قبل;احكوا للأولاد قصة الاستقلال سنة 1946"
+   ],
+   "e": [
+    "Independence Day",
+    "25 May every year, a public holiday",
+    "A day off that suits a family outing in Jordan or a museum visit.",
+    "Raise the flag;Choose a place in Jordan you have not visited;Tell the children the story of independence in 1946"
+   ]
+  },
+  "vr08": {
+   "id": "vr08",
+   "s": "2027-06-06",
+   "f": "2027-06-06",
+   "ok": 0,
+   "ct": "kd",
+   "g": "re",
+   "art": "book",
+   "cc": [
+    "jo",
+    "ps",
+    "sy",
+    "lb",
+    "eg",
+    "iq",
+    "sa",
+    "kw",
+    "bh",
+    "qa",
+    "ae",
+    "om",
+    "ma",
+    "tr",
+    "ba",
+    "uz",
+    "my"
+   ],
+   "a": [
+    "رأس السنة الهجرية 1449",
+    "1 محرّم 1449",
+    "عطلة رسمية بالأردن. وقت حلو لقصة الهجرة ولأهداف جديدة. الموعد متوقع، والرسمي حسب رؤية الهلال.",
+    "احكوا للأولاد قصة الهجرة;علّموهم أسماء الأشهر الهجرية;اكتبوا هدف واحد لكل واحد بالبيت"
+   ],
+   "e": [
+    "Hijri New Year 1449",
+    "1 Muharram 1449",
+    "A public holiday in Jordan. A good time for the story of the Hijra and new goals. The date is expected; the official one follows the moon sighting.",
+    "Tell the children the story of the Hijra;Teach them the Hijri months;Write one goal for each person at home"
+   ]
+  },
+  "vr09": {
+   "id": "vr09",
+   "s": "2027-08-14",
+   "f": "2027-08-14",
+   "ok": 0,
+   "ct": "kd",
+   "g": "re",
+   "art": "mosque",
+   "cc": [
+    "jo",
+    "ps",
+    "sy",
+    "lb",
+    "eg",
+    "iq",
+    "sa",
+    "kw",
+    "bh",
+    "qa",
+    "ae",
+    "om",
+    "ma",
+    "tr",
+    "ba",
+    "uz",
+    "my"
+   ],
+   "a": [
+    "ذكرى المولد النبوي الشريف",
+    "12 ربيع الأول 1449",
+    "عطلة رسمية بالأردن، ووقت نقرأ فيه السيرة مع الأولاد. الموعد متوقع، والرسمي حسب رؤية الهلال.",
+    "اقرأوا قصة من السيرة;اختاروا خُلُق من أخلاق النبي ﷺ وطبّقوه أسبوع;أكثروا من الصلاة على النبي ﷺ"
+   ],
+   "e": [
+    "Mawlid, the Prophet's birthday",
+    "12 Rabi al-Awwal 1449",
+    "A public holiday in Jordan and a time to read the Seerah with the children. The date is expected; the official one follows the moon sighting.",
+    "Read a story from the Seerah;Pick one of the Prophet's manners and practise it for a week;Send blessings upon the Prophet often"
+   ]
+  },
+  "vg01": {
+   "id": "vg01",
+   "s": "2027-07-21",
+   "f": "2027-07-25",
+   "ok": 0,
+   "ct": "cf",
+   "g": "fe",
+   "art": "market",
+   "a": [
+    "مهرجان العسل الأردني",
+    "حدائق الحسين، عمّان",
+    "عسل من المنحل مباشرة، وتعرّف على حياة النحل. الموعد تقديري: السنة الماضية كان من 22 لـ26 تموز.",
+    "تأكدوا من الموعد قبل بأسبوع;ذوقوا أكثر من نوع قبل ما تشتروا;العسل ممنوع للأطفال تحت السنة"
+   ],
+   "e": [
+    "Jordanian Honey Festival",
+    "Al Hussein Parks, Amman",
+    "Honey straight from the beekeeper, and a look at how bees live. The date is an estimate: last year it ran 22 to 26 July.",
+    "Check the date a week before;Taste several kinds before buying;Honey is not safe for babies under one year"
+   ]
+  },
+  "vg02": {
+   "id": "vg02",
+   "s": "2027-10-21",
+   "f": "2027-10-23",
+   "ok": 0,
+   "ct": "cf",
+   "g": "fe",
+   "art": "market",
+   "a": [
+    "مهرجان الرمان بإربد",
+    "حدائق الملك عبدالله الثاني، إربد",
+    "رمان ودبس ومربى ومنتجات ريفية وحرف يدوية من أهل المنطقة. الموعد تقديري على أساس السنة الماضية، من الخميس للسبت.",
+    "تأكدوا من الموعد قبل بأسبوع;خدوا معكم أكياس قماش;روحوا الصبح قبل الزحمة"
+   ],
+   "e": [
+    "Irbid Pomegranate Festival",
+    "King Abdullah II Gardens, Irbid",
+    "Pomegranates, molasses, jam, rural products and handicrafts from local people. The date is an estimate from last year, Thursday to Saturday.",
+    "Check the date a week before;Bring cloth bags;Go in the morning before the crowds"
+   ]
+  },
+  "vg03": {
+   "id": "vg03",
+   "s": "2027-11-09",
+   "f": "2027-11-11",
+   "ok": 0,
+   "ct": "cf",
+   "g": "fe",
+   "art": "market",
+   "a": [
+    "المهرجان الدولي للتمور الأردنية",
+    "عمّان، المكان بيتأكد",
+    "معرض تمور أردنية وعربية. الموعد تقديري: السنة الماضية انفتح 10 تشرين الثاني.",
+    "تأكدوا من الموعد والمكان;اسألوا عن الفرق بين الأنواع;خدوا حصتكم لرمضان من المزارع مباشرة"
+   ],
+   "e": [
+    "International Jordanian Dates Festival",
+    "Amman, venue to be confirmed",
+    "A show of Jordanian and Arab dates. The date is an estimate: last year it opened on 10 November.",
+    "Check the date and venue;Ask how the varieties differ;Buy your Ramadan dates straight from the farmers"
+   ]
+  },
+  "vg04": {
+   "id": "vg04",
+   "s": "2027-11-25",
+   "f": "2027-12-04",
+   "ok": 0,
+   "ct": "cf",
+   "g": "fe",
+   "art": "market",
+   "a": [
+    "مهرجان الزيتون الوطني",
+    "معارض مكة مول، عمّان",
+    "زيت جديد ومنتجات ريفية من كل المحافظات، وبتقدر تفحص زيتك مجانًا بجناح البحوث الزراعية. الموعد تقديري: السنة الماضية كان من 26 تشرين الثاني لـ5 كانون الأول.",
+    "تأكدوا من الموعد قبل بأسبوع;خدوا عيّنة من زيت البيت للفحص;ذوقوا الزيت قبل ما تشتروا"
+   ],
+   "e": [
+    "National Olive Festival",
+    "Mecca Mall exhibition centre, Amman",
+    "New oil and rural products from every governorate, and a free oil test at the agricultural research stand. The date is an estimate: last year it ran 26 November to 5 December.",
+    "Check the date a week before;Bring a sample of your oil for testing;Taste before you buy"
+   ]
+  },
+  "va01": {
+   "id": "va01",
+   "s": "2027-01-03",
+   "f": "2027-01-04",
+   "ok": 1,
+   "ct": "kd",
+   "g": "sk",
+   "art": "hills",
+   "cc": [
+    "jo",
+    "ps",
+    "sy",
+    "lb",
+    "eg",
+    "iq",
+    "sa",
+    "kw",
+    "bh",
+    "qa",
+    "ae",
+    "om"
+   ],
+   "a": [
+    "شهب الرباعيات",
+    "ليلة الأحد على الاثنين، من أي مكان معتم",
+    "من أقوى زخات الشهب بالسنة، والقمر هالمرة هلال رفيع وما بيخرّب المنظر. أحسن وقت بعد نص الليل لحد الفجر.",
+    "ابعدوا عن ضو المدينة;البسوا دافي وخدوا فرشة وترمس;عوّدوا عيونكم على العتمة ثلث ساعة وبدون هاتف;شوفوا الطقس قبل ما تطلعوا"
+   ],
+   "e": [
+    "Quadrantid meteors",
+    "Sunday night to Monday, from any dark place",
+    "One of the year's strongest meteor showers, with only a thin moon this time. Best after midnight until dawn.",
+    "Get away from city lights;Dress warmly and bring a mat and a flask;Give your eyes 20 minutes in the dark, no phones;Check the weather first"
+   ]
+  },
+  "va02": {
+   "id": "va02",
+   "s": "2027-07-30",
+   "f": "2027-07-31",
+   "ok": 1,
+   "ct": "kd",
+   "g": "sk",
+   "art": "desert",
+   "cc": [
+    "jo",
+    "ps",
+    "sy",
+    "lb",
+    "eg",
+    "iq",
+    "sa",
+    "kw",
+    "bh",
+    "qa",
+    "ae",
+    "om"
+   ],
+   "a": [
+    "شهب الدلويات",
+    "ليلة 30 على 31 تموز، من أي مكان معتم",
+    "شهب صيفية هادية والقمر شبه غايب، فالليلة بتناسب التخييم. أحسن وقت بعد نص الليل.",
+    "اختاروا مكان معتم وآمن مثل وادي رم أو الأزرق;خدوا فرشات وميّ;عدّوا الشهب مع الأولاد"
+   ],
+   "e": [
+    "Delta Aquariid meteors",
+    "Night of 30 to 31 July, from any dark place",
+    "A gentle summer shower with almost no moon, so it suits a camping night. Best after midnight.",
+    "Pick a dark, safe place such as Wadi Rum or Azraq;Bring mats and water;Count the meteors with the children"
+   ]
+  },
+  "va03": {
+   "id": "va03",
+   "s": "2027-08-02",
+   "f": "2027-08-02",
+   "ok": 1,
+   "ct": "kd",
+   "g": "sk",
+   "art": "desert",
+   "a": [
+    "كسوف الشمس الكبير",
+    "كل الأردن، الاثنين من 11:41 الصبح لـ2:18",
+    "القمر بيغطي حوالي 78% من الشمس بعمّان، والذروة الساعة 1:01 الظهر. بالجنوب بيتغطى أكثر.",
+    "ممنوع النظر للشمس بالعين ولا بنظارة شمسية عادية;اشتروا نظارات كسوف أصلية ISO 12312-2 من بدري;أو شوفوا ظل الشمس من ثقب صغير بكرتونة;صلاة الكسوف سنّة، اسألوا مسجد الحي;ديروا بالكم على الأولاد طول الوقت"
+   ],
+   "e": [
+    "The big solar eclipse",
+    "All Jordan, Monday 11:41 am to 2:18 pm",
+    "The Moon covers about 78% of the Sun in Amman, with the peak at 1:01 pm. The south sees more.",
+    "Never look at the Sun with bare eyes or ordinary sunglasses;Buy genuine ISO 12312-2 eclipse glasses early;Or watch the shadow through a small hole in a card;The eclipse prayer is a sunnah, ask your local mosque;Watch the children the whole time"
+   ]
+  },
+  "va04": {
+   "id": "va04",
+   "s": "2027-08-12",
+   "f": "2027-08-13",
+   "ok": 1,
+   "ct": "kd",
+   "g": "sk",
+   "art": "desert",
+   "cc": [
+    "jo",
+    "ps",
+    "sy",
+    "lb",
+    "eg",
+    "iq",
+    "sa",
+    "kw",
+    "bh",
+    "qa",
+    "ae",
+    "om"
+   ],
+   "a": [
+    "شهب البرشاويات",
+    "ليلة 12 على 13 آب، من أي مكان معتم",
+    "أشهر شهب الصيف. القمر قوي هالسنة، فأحسن وقت بعد ما يغيب وقبل الفجر.",
+    "روحوا على مكان معتم وآمن;خلّوا القمر ورا ظهركم;خدوا فرشات وأكل خفيف"
+   ],
+   "e": [
+    "Perseid meteors",
+    "Night of 12 to 13 August, from any dark place",
+    "The best-known summer shower. The moon is bright this year, so the best time is after it sets and before dawn.",
+    "Go somewhere dark and safe;Keep the moon behind you;Bring mats and snacks"
+   ]
+  },
+  "va05": {
+   "id": "va05",
+   "s": "2027-12-13",
+   "f": "2027-12-14",
+   "ok": 1,
+   "ct": "kd",
+   "g": "sk",
+   "art": "hills",
+   "cc": [
+    "jo",
+    "ps",
+    "sy",
+    "lb",
+    "eg",
+    "iq",
+    "sa",
+    "kw",
+    "bh",
+    "qa",
+    "ae",
+    "om"
+   ],
+   "a": [
+    "شهب التوأميات",
+    "ليلة 13 على 14 كانون الأول",
+    "أقوى زخة بالسنة، بس القمر بدر هالسنة ورح تبين الشهب القوية بس. بتشوفوها حتى من سطح البيت.",
+    "البسوا دافي;طفّوا أضواء السطح;ارفعوا راسكم للسما ربع ساعة على الأقل"
+   ],
+   "e": [
+    "Geminid meteors",
+    "Night of 13 to 14 December",
+    "The strongest shower of the year, but the moon is full, so only the bright ones will show. You can watch from the roof.",
+    "Dress warmly;Turn off the roof lights;Look up for at least 15 minutes"
+   ]
+  },
+  "vh01": {
+   "id": "vh01",
+   "s": "2027-03-19",
+   "f": "2027-03-19",
+   "ok": 1,
+   "ct": "cm",
+   "g": "hk",
+   "art": "hills",
+   "u": "https://www.jordantrail.org/thru_hike/",
+   "a": [
+    "مسير أم قيس لمخربا",
+    "أم قيس، إربد",
+    "يوم مشي مع جمعية درب الأردن بين تلال الربيع: 14 كم وصعوبته متوسطة. الباص من عمّان 6 الصبح والرجعة 8 المسا. بتسجيل ورسوم.",
+    "سجّل من موقع درب الأردن;اسأل عن أصغر عمر مسموح;حذاء مشي مريح وميّ كفاية"
+   ],
+   "e": [
+    "Um Qais to Makhraba hike",
+    "Um Qais, Irbid",
+    "A day walk with the Jordan Trail Association through spring hills: 14 km, moderate. The bus leaves Amman at 6 am and returns at 8 pm. Registration and a fee.",
+    "Register on the Jordan Trail website;Ask about the minimum age;Bring walking shoes and enough water"
+   ]
+  },
+  "vh02": {
+   "id": "vh02",
+   "s": "2027-03-20",
+   "f": "2027-03-20",
+   "ok": 1,
+   "ct": "cm",
+   "g": "hk",
+   "art": "hills",
+   "u": "https://www.jordantrail.org/thru_hike/",
+   "a": [
+    "مسير مخربا لزقلاب",
+    "لواء الكورة، إربد",
+    "أقصر مسير بالموسم: 11 كم وصعوبته متوسطة. الباص من عمّان 6 الصبح. بتسجيل ورسوم.",
+    "سجّل من موقع درب الأردن;اسأل عن أصغر عمر مسموح;خد قبعة وواقي شمس"
+   ],
+   "e": [
+    "Makhraba to Ziglab hike",
+    "Koura district, Irbid",
+    "The shortest walk of the season: 11 km, moderate. The bus leaves Amman at 6 am. Registration and a fee.",
+    "Register on the Jordan Trail website;Ask about the minimum age;Bring a hat and sunscreen"
+   ]
+  },
+  "vh03": {
+   "id": "vh03",
+   "s": "2027-03-22",
+   "f": "2027-03-24",
+   "ok": 1,
+   "ct": "cm",
+   "g": "hk",
+   "art": "hills",
+   "u": "https://www.jordantrail.org/thru_hike/",
+   "a": [
+    "مسيرات غابات عجلون",
+    "راسون وعجلون",
+    "ثلاث مسيرات، كل يوم لحاله: بيت إيدس لراسون 16 كم، وراسون لعجلون 17 كم، وعجلون لخربة السوق 17 كم. كلها متوسطة الصعوبة، بتسجيل ورسوم.",
+    "اختار يوم واحد يناسبك;سجّل من موقع درب الأردن;المسافة طويلة، فتمرّن قبلها"
+   ],
+   "e": [
+    "Ajloun forest hikes",
+    "Rasoun and Ajloun",
+    "Three walks, one each day: Beit Idis to Rasoun 16 km, Rasoun to Ajloun 17 km and Ajloun to Khirbet al-Souq 17 km. All moderate, with registration and a fee.",
+    "Choose the day that suits you;Register on the Jordan Trail website;The distance is long, so train first"
+   ]
+  },
+  "vh04": {
+   "id": "vh04",
+   "s": "2027-03-19",
+   "f": "2027-04-28",
+   "ok": 1,
+   "ct": "cm",
+   "g": "hk",
+   "art": "petra",
+   "u": "https://www.jordantrail.org/thru_hike/",
+   "a": [
+    "درب الأردن كامل، موسم الربيع",
+    "من أم قيس للعقبة",
+    "مشي البلد من شمالها لجنوبها بأربعين يوم تقريبًا، وصعب وللمتمرّسين. بتقدر تاخد منطقة وحدة، 4 لـ6 أيام. بتسجيل ورسوم.",
+    "شوف المناطق ومستوى الصعوبة على الموقع;افحص لياقتك واسأل طبيبك إذا عندك مشكلة صحية;سجّل بدري"
+   ],
+   "e": [
+    "The whole Jordan Trail, spring",
+    "Um Qais to Aqaba",
+    "Walk the country north to south in about forty days. Challenging, for experienced walkers. You can join a single region of 4 to 6 days. Registration and a fee.",
+    "See the regions and difficulty on the website;Check your fitness, and ask your doctor if you have a health problem;Register early"
+   ]
+  },
+  "vh05": {
+   "id": "vh05",
+   "s": "2027-10-08",
+   "f": "2027-11-17",
+   "ok": 1,
+   "ct": "cm",
+   "g": "hk",
+   "art": "petra",
+   "u": "https://www.jordantrail.org/thru_hike/",
+   "a": [
+    "درب الأردن كامل، موسم الخريف",
+    "من أم قيس للعقبة",
+    "نفس المسير بجو الخريف، وممكن تنضم لمنطقة وحدة مثل ضانا للبترا. صعب وللمتمرّسين، بتسجيل ورسوم.",
+    "شوف المناطق على الموقع;ابدأ تمرين من الصيف;سجّل بدري"
+   ],
+   "e": [
+    "The whole Jordan Trail, autumn",
+    "Um Qais to Aqaba",
+    "The same walk in autumn weather, or join one region such as Dana to Petra. Challenging, for experienced walkers. Registration and a fee.",
+    "See the regions on the website;Start training in summer;Register early"
+   ]
+  },
+  "vs01": {
+   "id": "vs01",
+   "s": "2027-12-23",
+   "f": "2028-01-21",
+   "ok": 1,
+   "ct": "cm",
+   "g": "ra",
+   "art": "ball",
+   "cc": [
+    "jo",
+    "ps",
+    "sy",
+    "lb",
+    "eg",
+    "iq",
+    "sa",
+    "kw",
+    "bh",
+    "qa",
+    "ae",
+    "om"
+   ],
+   "a": [
+    "كأس آسيا والنشامى",
+    "السعودية، وعلى التلفزيون",
+    "البطولة تأجلت من كانون الثاني لآخر السنة. النشامى بمجموعة أوزبكستان والبحرين وكوريا الشمالية، ومواعيد مبارياتهم الجديدة لسا ما نزلت.",
+    "لا تعتمدوا مواعيد كانون الثاني القديمة;لمّوا العيلة واحضروها سوا;رتّبوا المباريات حوالي وقت الصلاة"
+   ],
+   "e": [
+    "Asian Cup and the Nashama",
+    "Saudi Arabia, and on television",
+    "The tournament moved from January to the end of the year. Jordan is in a group with Uzbekistan, Bahrain and North Korea, and the new match times are not out yet.",
+    "Ignore the old January times;Gather the family and watch together;Plan the matches around prayer times"
    ]
   }
  },
