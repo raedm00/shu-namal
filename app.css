@@ -176,3 +176,5 @@ header .in{padding-bottom:46px}
 .hjx button{display:grid;grid-template-columns:1fr auto;gap:0 10px;width:100%;text-align:start;align-items:center;color:inherit;background:none;padding:10px 0;min-height:52px}.hjx span{grid-column:1;font-size:14px;color:var(--soft)}.hjx i{grid-column:2;grid-row:1/3;font-style:normal;font-weight:700}
 .hjv{display:grid;gap:8px}.hjv label{display:grid;gap:4px;font-weight:700}.hjv fieldset{border:0;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr 2fr 1.4fr;gap:8px}.hjv legend{font-weight:700;padding:0 0 4px}.hjv :is(input,select){min-height:48px;width:100%}.hjv output{font:800 20px/1.4 "Baloo Bhaijaan 2",Tahoma,sans-serif}
 .hja button{background:var(--card)!important;color:inherit!important;border:1.5px solid var(--line)}.hja button[aria-pressed=true]{background:#7d2aa0!important;color:#fff!important;border-color:#7d2aa0}
+/* quiz consent */
+.wd .qok{display:flex!important;gap:10px;align-items:flex-start;margin:10px 0;font-size:15px;line-height:1.6}.qok #qag{width:26px!important;min-width:26px;height:26px;min-height:26px;flex:none;margin:3px 0 0;padding:0}.qok span{flex:1;min-width:0}.lgl p{overflow-wrap:anywhere}
