@@ -1,8 +1,8 @@
 {
- "rev": 1798416443,
+ "rev": 1798416872,
  "app": {
-  "v": 44,
-  "n": "2.26.1",
+  "v": 45,
+  "n": "2.27.0",
   "u": ""
  },
  "only": [
@@ -28,11 +28,11 @@
    "v": "prog",
    "a": [
     "وين ما كنت، شو في حواليك",
-    "التطبيق بيعرف دولتك وبيعرضلك أماكنها. 51 مكان جديد بالخليج ومصر."
+    "التطبيق بيعرف دولتك وبيعرضلك أماكنها. 105 أماكن جديدة بالخليج ومصر وسوريا ولبنان والعراق وفلسطين."
    ],
    "e": [
     "Wherever you are",
-    "The app finds your country and shows its places. 51 new ones in the Gulf and Egypt."
+    "The app finds your country and shows its places. 105 new ones in the Gulf, Egypt, Syria, Lebanon, Iraq and Palestine."
    ]
   },
   {

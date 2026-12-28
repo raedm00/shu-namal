@@ -395,6 +395,7 @@ sfx('back'in d||'close'in d?'back':d.fav?(b.getAttribute('aria-pressed')=='true'
 document.addEventListener('change',e=>{if(e.target.matches?.('select,input[type=checkbox],input[type=radio]'))sfx('sel')},true);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)AC?.suspend?.();else quiet()});
 // ---- country: found from the phone's location when the app opens, or chosen by hand. countries.js holds the list ----
+Object.assign(PP,CPP);
 const CN=()=>tr_(CTR[CC].n,CTR[CC].e),AR=()=>CC=='jo'?AREAS:CTR[CC].c.map((c,i)=>[CC+i,...c]);
 const csel=()=>`<div class="whf evp ctw"><label><b>${tr_('إنت بأي دولة؟','Which country are you in?')}</b><select data-cc>${Object.keys(CTR).filter(chas).map(k=>`<option value="${k}"${k==CC?' selected':''}>${esc(tr_(CTR[k].n,CTR[k].e))}</option>`).join('')}</select></label></div>`;
 const LOC=()=>NV?NV.locate():new Promise((r,j)=>navigator.geolocation?navigator.geolocation.getCurrentPosition(g=>r([+g.coords.latitude.toFixed(3),+g.coords.longitude.toFixed(3)]),e=>j({code:e.code==1?'denied':''}),{timeout:2e4,maximumAge:6e5}):j({}));

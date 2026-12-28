@@ -4,7 +4,7 @@
 const MORE={
 log:[
 {"id":"l261228c","d":"2026-12-28","v":"know","a":["صار للتطبيق صوت","نغمات خفيفة لما تختار، وأصوات للصح والغلط بالتحدي. بتسكّرها من زر السماعة فوق."],"e":["The app has sounds","Soft tones when you tap, and right or wrong sounds in the challenge. Turn them off with the speaker button at the top."]},
-{"id":"l261228b","d":"2026-12-28","v":"prog","a":["وين ما كنت، شو في حواليك","التطبيق بيعرف دولتك وبيعرضلك أماكنها. 51 مكان جديد بالخليج ومصر."],"e":["Wherever you are","The app finds your country and shows its places. 51 new ones in the Gulf and Egypt."]},
+{"id":"l261228b","d":"2026-12-28","v":"prog","a":["وين ما كنت، شو في حواليك","التطبيق بيعرف دولتك وبيعرضلك أماكنها. 105 أماكن جديدة بالخليج ومصر وسوريا ولبنان والعراق وفلسطين."],"e":["Wherever you are","The app finds your country and shows its places. 105 new ones in the Gulf, Egypt, Syria, Lebanon, Iraq and Palestine."]},
 {"id":"l261228a","d":"2026-12-28","v":"prog","s":{"ng":"ws"},"a":["ورش وأشغال يدوية","25 مكان لتجربوا الفخار والفسيفساء والرسم والخط والطبخ، من إربد للعقبة."],"e":["Workshops and crafts","25 places to try pottery, mosaic, painting, calligraphy and cooking, from Irbid to Aqaba."]},
 {"id":"l261227c","d":"2026-12-27","v":"gift","a":["هدية لكل مناسبة لحالها","ترتيب جديد و44 فكرة جديدة: للبيبي، للعروسين، للبيت الجديد، وللجد والجدة."],"e":["A gift page for every occasion","A new order and 44 new ideas: for babies, newlyweds, new homes and grandparents."]},
 {"id":"l261227a","d":"2026-12-27","v":"cook","s":{"kt":"f"},"a":["18 وصفة غربية مفصّلة","باستا وستيك وفاهيتا وبراونيز، ومع كل خطوة وقتها."],"e":["18 detailed Western recipes","Pasta, steak, fajitas and brownies, with a time for every step."]},
