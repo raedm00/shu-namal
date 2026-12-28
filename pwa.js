@@ -101,12 +101,13 @@
   var app = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
   root.classList.add("native");
   var tint = () => {
-    const h = document.querySelector("header"), m = document.querySelector("meta[name=theme-color]"), c = h && h.offsetHeight && h.getBoundingClientRect().bottom > 40 ? "#708dc9" : getComputedStyle(document.body).backgroundColor;
+    const h = document.querySelector("header"), m = document.querySelector("meta[name=theme-color]"), c = h && h.offsetHeight && h.getBoundingClientRect().bottom > 40 ? root.classList.contains("ngt") ? "#708dc9" : "#15133a" : getComputedStyle(document.body).backgroundColor;
     if (m && m.content != c) m.content = c;
   };
   addEventListener("scroll", tint, { passive: true });
   addEventListener("click", () => setTimeout(tint, 60));
   addEventListener("popstate", () => setTimeout(tint, 60));
+  addEventListener("look", () => setTimeout(tint, 60));
   setTimeout(tint, 800);
   var iphone = /iPhone|iPad|iPod/.test(navigator.userAgent) || navigator.platform == "MacIntel" && navigator.maxTouchPoints > 1;
   function tip() {
