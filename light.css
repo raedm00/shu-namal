@@ -102,3 +102,4 @@ header .in{padding-bottom:46px}
 @media (min-width:760px){#hero{object-position:50% 100%}}
 
 .hi{display:grid;place-items:center;height:86px}.hi img{width:74px;height:74px;filter:drop-shadow(0 5px 5px #0000002e)}.qk .wide .hi{height:84px;width:104px}
+.ad>.hi{width:92px;height:92px;flex:none}.ad>.hi img{width:84px;height:84px}.adt{background:#8edcf0;padding:26px 0 18px}.adt .hi img{width:112px;height:112px}.adt .hi{height:116px}
