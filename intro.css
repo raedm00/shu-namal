@@ -1,0 +1,25 @@
+/* the opening: a 3D kite spins up, the sections circle it, the name lands, then the home page shows */
+#intro{position:fixed;inset:0;z-index:99;overflow:hidden;background:#5a1480;direction:rtl;transition:opacity .38s ease-in,transform .38s ease-in;-webkit-user-select:none;user-select:none}
+#intro.out{opacity:0;transform:scale(1.14);pointer-events:none}
+#intro .sky{position:absolute;inset:0;opacity:0;transition:opacity .7s ease;background:radial-gradient(circle at 50% 40%,#b23bc4 0,transparent 46%),linear-gradient(180deg,#2a0b57,#5b1282 48%,#9a1f94)}
+#intro.day .sky{background:radial-gradient(circle at 50% 38%,rgb(255 255 255/.95) 0,rgb(255 255 255/.55) 22%,rgb(255 255 255/0) 52%),linear-gradient(180deg,#4aa5f0,#9ad4fb 34%,#ffe6d3 54%,#ffb58f 72%,#ff9552)}
+#intro.go .sky{opacity:1}
+#intro .st{position:absolute;color:#ffd98a;font:20px/1 serif;opacity:0;animation:iTw 1.5s ease-in-out infinite}#intro.day .st{color:#fff}
+#intro .cl{position:absolute;width:190px;height:58px;border-radius:60px;background:#fff;opacity:0;transition:opacity .8s;filter:drop-shadow(0 10px 10px #7a2c3c2e)}#intro .cl::before,#intro .cl::after{content:"";position:absolute;border-radius:50%;background:inherit}
+#intro .cl::before{width:92px;height:92px;left:28px;top:-44px;box-shadow:inset 8px 10px 18px #fff}#intro .cl::after{width:70px;height:70px;left:98px;top:-28px}
+#intro .cl{background:linear-gradient(180deg,#b57bdd,#7c35ad)}#intro.day .cl{background:linear-gradient(180deg,#fff,#ffe4d8)}#intro.go .cl{opacity:.96}
+#intro .c1{left:-46px;bottom:4%;animation:iCl 7s linear infinite alternate}#intro .c2{right:-60px;bottom:8%;transform:scale(1.2);animation:iCl2 8s linear infinite alternate}#intro .c3{left:26%;bottom:-24px;animation:iCl 9s linear infinite alternate-reverse}
+#intro .stage{position:absolute;left:50%;top:40%;width:0;height:0}
+#intro .kite{position:absolute;width:236px;height:321px;left:-118px;top:-168px;z-index:50;transform:translateY(calc(10vh + 8px)) scale(.6);filter:drop-shadow(0 22px 18px #1d063a59)}
+#intro.go .kite{animation:iFly 1.25s cubic-bezier(.3,.9,.3,1) forwards}
+#intro .ic{position:absolute;width:74px;height:74px;left:-37px;top:-37px;opacity:0;will-change:transform;filter:drop-shadow(0 8px 7px #1d063a4d)}
+#intro h2{position:absolute;inset-inline:0;top:calc(40% + 172px);margin:0;text-align:center;font:800 clamp(44px,13.4vw,64px)/1.2 "Baloo Bhaijaan 2",Tahoma,sans-serif;perspective:500px;color:#fff}
+#intro h2 span{display:inline-block;margin:0 .11em;opacity:0;text-shadow:0 1px 0 #ffd6a0,0 2px 0 #ffc071,0 3px 0 #ffa94a,0 4px 0 #f28f2f,0 5px 0 #d9731e,0 6px 0 #b95a14,0 12px 14px #1a043066}
+#intro.day h2{color:#fff}#intro.day h2 span{text-shadow:0 1px 0 #ff9db0,0 2px 0 #ff7a92,0 3px 0 #ff5c78,0 4px 0 #ee4263,0 5px 0 #d62f52,0 6px 0 #b32344,0 12px 14px #7a1a2a66}
+#intro.go h2 span{animation:iPop .62s cubic-bezier(.2,1.5,.4,1) forwards}#intro.go h2 span:nth-child(1){animation-delay:1.05s}#intro.go h2 span:nth-child(2){animation-delay:1.2s}#intro.go h2 span:nth-child(3){animation-delay:1.35s}
+#intro p{position:absolute;inset-inline:0;top:calc(40% + 172px + clamp(62px,18vw,88px));margin:0;text-align:center;font:700 17px/1.5 Almarai,Tahoma,sans-serif;color:#fff;opacity:0}#intro.go p{animation:iUp .5s 1.75s ease-out forwards}#intro.day p{color:#5a1a2c}
+@keyframes iFly{0%{transform:translateY(calc(10vh + 8px)) scale(.6)}22%{transform:translateY(calc(10vh + 24px)) scale(.56)}72%{transform:translateY(-26px) scale(1.05)}100%{transform:none}}
+@keyframes iPop{0%{opacity:0;transform:translateY(-70px) rotateX(80deg) scale(.5)}45%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes iUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes iTw{0%,100%{opacity:.1;transform:scale(.6)}50%{opacity:1;transform:scale(1.15) rotate(20deg)}}
+@keyframes iCl{from{translate:0}to{translate:46px}}@keyframes iCl2{from{translate:0}to{translate:-44px}}
