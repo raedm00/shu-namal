@@ -56,6 +56,14 @@
       busy[cc] = 0;
     }
   }
+  async function cityForecast(get2, ls2, put2, k, lat, lon, off) {
+    const all = ls2("wxl", {}), now = Date.now();
+    if (all[k] && now - all[k].t < 3 * 36e5) return all[k].r;
+    const d = await get2(`https://api.met.no/weatherapi/locationforecast/2.0/complete?lat=${lat}&lon=${lon}`), r = daily(d.properties.timeseries, [], off);
+    if (!r.length) throw new Error("weather empty");
+    put2("wxl", Object.fromEntries([...Object.entries(ls2("wxl", {})).filter((x) => x[0] != k), [k, { t: now, r }]].slice(-12)));
+    return r;
+  }
 
   // src/pwa.js
   var ls = (k, d) => {
@@ -105,6 +113,7 @@
     document.body.append(d);
   }
   window.PWA = {
+    city: (k, lat, lon, off) => cityForecast(get, ls, put, k, lat, lon, off),
     wx: () => {
       if (api) weather().catch(() => {
       });

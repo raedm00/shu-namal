@@ -216,6 +216,10 @@ const ccOf=p=>{let b='',z=1e9;for(const k in CTR){const d=cnear(CTR[k].c,p)[1];i
 const cget=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};
 // the country that the phone's own clock is set to
 const tzc=()=>{let z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone}catch{}return {'Asia/Gaza':'ps','Asia/Jerusalem':'ps','Asia/Tel_Aviv':'ps','Asia/Kuching':'my','Asia/Samarkand':'uz','Asia/Istanbul':'tr','Turkey':'tr','Egypt':'eg','Africa/El_Aaiun':'ma'}[z]||Object.keys(CTR).find(k=>CTR[k].z==z)||''};
-let CC=(()=>{const s=cget('ctry');if(CTR[s])return s;const k=tzc();return k&&PLACES.some(a=>a.t=='x'&&a.c==CTR[k].n)?k:'jo'})();
+const tzname=()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone}catch{return ''}};
+// CC is where the phone is: its last location, then a country set by hand when the location is off, then the phone's clock. Looking at another country never changes it.
+// A location saved under another clock is old (the visitor has travelled), so it is dropped
+let CC=(()=>{const has=k=>k&&CTR[k]&&(k=='jo'||PLACES.some(a=>a.t=='x'&&a.c==CTR[k].n)),z=cget('ptz');if(z&&z!=tzname()){for(const k of['area','ptz','hcm'])try{localStorage.setItem(k,'""')}catch{}}
+const p=cget('area')=='pt'&&cget('pt'),a=p&&ccOf(p),m=cget('hcm'),k=tzc();return has(a)?a:has(m)?m:has(k)?k:'jo'})();
 // Turns the list of places around the chosen country: its places become the local ones (t o, c = nearest city) and Jordan becomes one of the countries abroad.
 function cset(){if(CC=='jo')return;const N=CTR[CC].n;PLACES.forEach((p,i)=>{if(p.t=='o')PLACES[i]={...p,t:'x',c:CTR.jo.n,hk:p.c};else if(p.t=='x'&&p.c==N)PLACES[i]={...p,t:'o',c:p.xy?cnear(CTR[CC].c,p.xy)[0][0]:CTR[CC].c[0][0]}});const u=PLACES.findIndex(p=>p.id=='umrah');if(CC=='sa'&&u>=0)PLACES.splice(u,1)}
