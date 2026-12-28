@@ -161,3 +161,5 @@ header .in{padding-bottom:46px}
 .gaskd{padding-top:20px!important}.gaskd h2{padding-inline-end:64px}.gaskd h3{margin:18px 0 0}.gask{margin-top:12px}
 /* info boxes: label on top, then the value */
 .facts div{display:flex;flex-direction:column}.facts span{order:-1;font-size:14px;margin-bottom:1px}.facts i{font-style:normal;font-size:13.5px;line-height:1.4;margin-top:2px}
+/* long English words on narrow phones */
+.ln b{min-width:max-content}.card h3,.card b,.ktl b,.evc h3{overflow-wrap:anywhere}
