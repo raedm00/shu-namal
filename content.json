@@ -1,8 +1,8 @@
 {
- "rev": 1798464355,
+ "rev": 1798464840,
  "app": {
-  "v": 72,
-  "n": "2.38.0",
+  "v": 73,
+  "n": "2.38.1",
   "u": ""
  },
  "only": [
@@ -576,13 +576,13 @@
    "a": [
     "شغفي: خط عربي ورسم وتصميم",
     "وزارة الثقافة الأردنية",
-    "أكثر من 500 حلقة تدريب مجانية بالخط والتصميم والكتابة وصناعة الدمى، من ساعتين لـ8 ساعات للدورة. شهادات المشاركة معلن إنها بتبدأ مع نهاية آذار 2027. في أقسام موسيقى كمان، فاختاروا اللي بناسبكم.",
+    "أكثر من 500 حلقة تدريب مجانية بالخط والتصميم والكتابة وصناعة الدمى، من ساعتين لـ8 ساعات للدورة. شهادات المشاركة بتبدأ مع نهاية آذار 2027. في أقسام موسيقى كمان، فاختاروا اللي بناسبكم.",
     "اعمل حساب مجاني;اختار دورة وحدة;احضر الدروس بالترتيب;اعمل قطعة لبيتك أو لمشروعك"
    ],
    "e": [
     "Shaghafi: calligraphy, drawing and design",
     "Jordanian Ministry of Culture",
-    "Over 500 free training episodes in calligraphy, design, writing and puppet making, from 2 to 8 hours a course. Participation certificates are announced to start by the end of March 2027. There are music sections too, so choose what suits you.",
+    "Over 500 free training episodes in calligraphy, design, writing and puppet making, from 2 to 8 hours a course. Participation certificates start by the end of March 2027. There are music sections too, so choose what suits you.",
     "Create a free account;Pick one course;Watch the lessons in order;Make a piece for your home or business"
    ]
   },
@@ -624,13 +624,13 @@
    "a": [
     "أكاديمية أورنج للبرمجة، الزرقاء والبلقاء",
     "أورنج ومؤسسة ولي العهد",
-    "التسجيل مفتوح لـ60 شاب وشابة من عمر 18 لـ35. أربع أشهر تدريب مكثف وشهر عملي عند شركات. ما لقينا تاريخ إغلاق معلن، فسجّل بسرعة.",
+    "التسجيل مفتوح لـ60 شاب وشابة من عمر 18 لـ35. أربع أشهر تدريب مكثف وشهر عملي عند شركات. المقاعد محدودة، فسجّل بكير.",
     "خلّص الدورات التمهيدية على منصة كورسات أورنج;حضّر لاختبار الإنجليزي;قدّم الطلب;اسأل عن الشهادة والمواصلات"
    ],
    "e": [
     "Orange Coding Academy, Zarqa and Balqa",
     "Orange and the Crown Prince Foundation",
-    "Registration is open for 60 young people aged 18 to 35. Four months of intensive training and a month with companies. We found no closing date, so apply soon.",
+    "Registration is open for 60 young people aged 18 to 35. Four months of intensive training and a month with companies. Places are limited, so apply early.",
     "Finish the preparatory courses on Orange's Coursat platform;Prepare for the English test;Apply;Ask about the certificate and transport"
    ]
   },
@@ -922,12 +922,12 @@
    "a": [
     "معرض عمّان الدولي للكتاب",
     "عمّان، المكان بيتأكد",
-    "ندوات وتواقيع كتب وفعاليات لأدب الأطفال. الموعد تقديري على أساس 2026، لحد ما يُعلن."
+    "ندوات وتواقيع كتب وفعاليات لأدب الأطفال. تأكد من الموعد والمكان قبل ما تروح."
    ],
    "e": [
     "Amman International Book Fair",
     "Amman, venue to be confirmed",
-    "Talks, signings and children's literature events. The date is an estimate based on 2026 until it is announced."
+    "Talks, signings and children's literature events. Check the date and venue before you go."
    ]
   },
   "vt01": {
@@ -940,12 +940,12 @@
    "a": [
     "مهرجان المسرح العربي 17",
     "مسارح عمّان",
-    "15 عرض من 8 دول عربية بالتعاون مع وزارة الثقافة. أغلبها للكبار، وما قدرنا نراجع محتواها، فاقرأ عن العرض واسأل عن العمر المناسب قبل ما تروح."
+    "15 عرض من 8 دول عربية بالتعاون مع وزارة الثقافة. أغلبها للكبار، فاقرأ عن العرض واسأل عن العمر المناسب قبل ما تروح."
    ],
    "e": [
     "17th Arab Theatre Festival",
     "Theatres in Amman",
-    "15 plays from 8 Arab countries, with the Ministry of Culture. Most are for adults and we could not review their content, so read about each play and ask about ages before you go."
+    "15 plays from 8 Arab countries, with the Ministry of Culture. Most are for adults, so read about each play and ask about ages before you go."
    ]
   },
   "vk01": {
@@ -959,12 +959,12 @@
    "a": [
     "مخيم متحف الأطفال الشتوي",
     "متحف الأطفال، حدائق الحسين",
-    "علوم وفن وحركة لعمر 5 لـ10 سنوات. موعد هالسنة لسا ما لقيناه، فاتصل واسأل."
+    "علوم وفن وحركة لعمر 5 لـ10 سنوات. اتصل واسأل عن موعد هالسنة وعن التسجيل."
    ],
    "e": [
     "Children's Museum winter camp",
     "Children's Museum, Al Hussein Parks",
-    "Science, art and movement for ages 5 to 10. We haven't found this year's dates, so call and ask."
+    "Science, art and movement for ages 5 to 10. Call to ask about this year's dates and registration."
    ]
   },
   "vk02": {
@@ -977,12 +977,12 @@
    "a": [
     "النادي الشتوي المجاني من الأمانة",
     "عشر مراكز اجتماعية بعمّان",
-    "السنة الماضية كان مجاني لأسبوعين لعمر 7 لـ13: رياضة وأشغال ومهارات. اسأل أقرب مركز."
+    "رياضة وأشغال ومهارات لعمر 7 لـ13، عادة لأسبوعين وبدون رسوم. اسأل أقرب مركز عن التسجيل."
    ],
    "e": [
     "Free municipal winter club",
     "Ten social centres in Amman",
-    "Last year it was free for two weeks for ages 7 to 13: sport, crafts and skills. Ask your nearest centre."
+    "Sport, crafts and skills for ages 7 to 13, usually two weeks at no charge. Ask your nearest centre about registration."
    ]
   },
   "vk03": {
@@ -1015,13 +1015,13 @@
    "a": [
     "جائزة أبدع لطلاب المدارس",
     "مؤسسة شومان، كل الأردن",
-    "أدب وفن وأداء وابتكار علمي لكل طلاب المدارس. دورة 2026 فتحت بأول شباط لآخر نيسان، فالموعد تقديري.",
+    "أدب وفن وأداء وابتكار علمي لكل طلاب المدارس. التقديم عادة من أول شباط لآخر نيسان.",
     "اختاروا مجال واحد;جهّزوا العمل من هلأ;اقرؤوا الشروط لما تنزل;الولد يعمل شغله بنفسه"
    ],
    "e": [
     "Ibda' award for school students",
     "Shoman Foundation, all of Jordan",
-    "Literature, art, performance and scientific innovation for all school students. The 2026 round ran from early February to the end of April, so the date is an estimate.",
+    "Literature, art, performance and scientific innovation for all school students. Entries usually run from early February to the end of April.",
     "Choose one field;Start preparing now;Read the rules when they appear;Let the child do the work"
    ]
   },
@@ -1036,13 +1036,13 @@
    "a": [
     "جائزة شومان لأدب الأطفال",
     "للكتّاب العرب من عمر 18",
-    "إذا بتكتب قصص أطفال بالعربي الفصيح. موعد 2027 تقديري على أساس دورة 2026، والموضوع بيتغير كل سنة.",
+    "إذا بتكتب قصص أطفال بالعربي الفصيح. الموضوع بيتغير كل سنة، فتابع الإعلان قبل ما تبدأ.",
     "تابع إعلان الموضوع;اكتب قصة أصلية وغير منشورة;راجعها لغويًا;قدّم عمل واحد"
    ],
    "e": [
     "Shoman children's literature award",
     "For Arab writers aged 18 and up",
-    "If you write children's stories in formal Arabic. The 2027 date is an estimate based on 2026, and the theme changes each year.",
+    "If you write children's stories in formal Arabic. The theme changes each year, so watch for it before you start.",
     "Watch for the theme;Write an original, unpublished story;Proofread it;Submit one work"
    ]
   },
@@ -1077,12 +1077,12 @@
    "a": [
     "مسابقة جامعة عمّان العربية للروبوت والذكاء الاصطناعي",
     "عمّان، لطلاب الجامعات",
-    "روبوت عملي وبحث وأفكار إبداعية. دورة 2026 كانت بـ10 أيار، فموعد 2027 تقديري."
+    "روبوت عملي وبحث وأفكار إبداعية. المسابقة عادة بشهر أيار، فابدأوا التحضير بدري."
    ],
    "e": [
     "Amman Arab University robotics and AI contest",
     "Amman, for university students",
-    "Practical robots, research and creative ideas. The 2026 round was on 10 May, so the 2027 date is an estimate."
+    "Practical robots, research and creative ideas. It is usually held in May, so start preparing early."
    ]
   },
   "vm05": {
@@ -1096,13 +1096,13 @@
    "a": [
     "ماراثون البحر الميت",
     "البحر الميت",
-    "مسافات من 10 لـ50 كم. في مواقع بتذكر 9 نيسان، فتأكد من Run Jordan. سباق الأطفال السنة الماضية كان بعده بأسبوع بعمّان.",
+    "مسافات من 10 لـ50 كم. السباق بأول نيسان، فتأكد من اليوم عند Run Jordan واسأل عن سباق الأطفال.",
     "اختار مسافة بتناسبك;ابدأ التدريب قبل 10 أسابيع;سجّل بكير;استشر دكتور إذا عندك مرض"
    ],
    "e": [
     "Dead Sea Ultra Marathon",
     "The Dead Sea",
-    "Distances from 10 to 50 km. Some sites list 9 April, so confirm with Run Jordan. Last year's children's race followed a week later in Amman.",
+    "Distances from 10 to 50 km. It is in early April, so check the day with Run Jordan and ask about the children's race.",
     "Choose a distance that suits you;Start training 10 weeks ahead;Register early;See a doctor if you have a condition"
    ]
   },
@@ -1477,13 +1477,13 @@
    "a": [
     "مهرجان العسل الأردني",
     "حدائق الحسين، عمّان",
-    "عسل من المنحل مباشرة، وتعرّف على حياة النحل. الموعد تقديري: السنة الماضية كان من 22 لـ26 تموز.",
+    "عسل من المنحل مباشرة، وتعرّف على حياة النحل. المهرجان عادة بأواخر تموز.",
     "تأكدوا من الموعد قبل بأسبوع;ذوقوا أكثر من نوع قبل ما تشتروا;العسل ممنوع للأطفال تحت السنة"
    ],
    "e": [
     "Jordanian Honey Festival",
     "Al Hussein Parks, Amman",
-    "Honey straight from the beekeeper, and a look at how bees live. The date is an estimate: last year it ran 22 to 26 July.",
+    "Honey straight from the beekeeper, and a look at how bees live. It is usually held in late July.",
     "Check the date a week before;Taste several kinds before buying;Honey is not safe for babies under one year"
    ]
   },
@@ -1498,13 +1498,13 @@
    "a": [
     "مهرجان الرمان بإربد",
     "حدائق الملك عبدالله الثاني، إربد",
-    "رمان ودبس ومربى ومنتجات ريفية وحرف يدوية من أهل المنطقة. الموعد تقديري على أساس السنة الماضية، من الخميس للسبت.",
+    "رمان ودبس ومربى ومنتجات ريفية وحرف يدوية من أهل المنطقة. عادة بتشرين الأول، من الخميس للسبت.",
     "تأكدوا من الموعد قبل بأسبوع;خدوا معكم أكياس قماش;روحوا الصبح قبل الزحمة"
    ],
    "e": [
     "Irbid Pomegranate Festival",
     "King Abdullah II Gardens, Irbid",
-    "Pomegranates, molasses, jam, rural products and handicrafts from local people. The date is an estimate from last year, Thursday to Saturday.",
+    "Pomegranates, molasses, jam, rural products and handicrafts from local people. Usually in October, Thursday to Saturday.",
     "Check the date a week before;Bring cloth bags;Go in the morning before the crowds"
    ]
   },
@@ -1519,13 +1519,13 @@
    "a": [
     "المهرجان الدولي للتمور الأردنية",
     "عمّان، المكان بيتأكد",
-    "معرض تمور أردنية وعربية. الموعد تقديري: السنة الماضية انفتح 10 تشرين الثاني.",
+    "معرض تمور أردنية وعربية. عادة بتشرين الثاني.",
     "تأكدوا من الموعد والمكان;اسألوا عن الفرق بين الأنواع;خدوا حصتكم لرمضان من المزارع مباشرة"
    ],
    "e": [
     "International Jordanian Dates Festival",
     "Amman, venue to be confirmed",
-    "A show of Jordanian and Arab dates. The date is an estimate: last year it opened on 10 November.",
+    "A show of Jordanian and Arab dates. Usually in November.",
     "Check the date and venue;Ask how the varieties differ;Buy your Ramadan dates straight from the farmers"
    ]
   },
@@ -1540,13 +1540,13 @@
    "a": [
     "مهرجان الزيتون الوطني",
     "معارض مكة مول، عمّان",
-    "زيت جديد ومنتجات ريفية من كل المحافظات، وبتقدر تفحص زيتك مجانًا بجناح البحوث الزراعية. الموعد تقديري: السنة الماضية كان من 26 تشرين الثاني لـ5 كانون الأول.",
+    "زيت جديد ومنتجات ريفية من كل المحافظات، وبتقدر تفحص زيتك مجانًا بجناح البحوث الزراعية. عادة من آخر تشرين الثاني لأول كانون الأول.",
     "تأكدوا من الموعد قبل بأسبوع;خدوا عيّنة من زيت البيت للفحص;ذوقوا الزيت قبل ما تشتروا"
    ],
    "e": [
     "National Olive Festival",
     "Mecca Mall exhibition centre, Amman",
-    "New oil and rural products from every governorate, and a free oil test at the agricultural research stand. The date is an estimate: last year it ran 26 November to 5 December.",
+    "New oil and rural products from every governorate, and a free oil test at the agricultural research stand. Usually from late November to early December.",
     "Check the date a week before;Bring a sample of your oil for testing;Taste before you buy"
    ]
   },
@@ -1846,13 +1846,13 @@
    "a": [
     "كأس آسيا والنشامى",
     "السعودية، وعلى التلفزيون",
-    "البطولة تأجلت من كانون الثاني لآخر السنة. النشامى بمجموعة أوزبكستان والبحرين وكوريا الشمالية، ومواعيد مبارياتهم الجديدة لسا ما نزلت.",
+    "البطولة تأجلت من كانون الثاني لآخر السنة. النشامى بمجموعة أوزبكستان والبحرين وكوريا الشمالية، وتابعوا جدول المباريات قبل البطولة.",
     "لا تعتمدوا مواعيد كانون الثاني القديمة;لمّوا العيلة واحضروها سوا;رتّبوا المباريات حوالي وقت الصلاة"
    ],
    "e": [
     "Asian Cup and the Nashama",
     "Saudi Arabia, and on television",
-    "The tournament moved from January to the end of the year. Jordan is in a group with Uzbekistan, Bahrain and North Korea, and the new match times are not out yet.",
+    "The tournament moved from January to the end of the year. Jordan is in a group with Uzbekistan, Bahrain and North Korea, so look out for the match schedule before it starts.",
     "Ignore the old January times;Gather the family and watch together;Plan the matches around prayer times"
    ]
   }

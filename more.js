@@ -2,6 +2,7 @@
 // Every item: id, add (the day it was added). Optional pk: photo name in photos/, and for a new photo cr: [author, licence, licence link, page link, title].
 // jo:1 on a log line means that it is only about Jordan. cc:["qa"] on an event names its countries; without it an event is for Jordan, or for everyone when on:1.
 // log: news about the app itself. v: view to open, s: choices to set in that view.
+// Wording: texts speak to the user only. Never mention our own research or checking (no "we found no date", "we could not review", "last year it was", "per the last guide", "the date is an estimate"). When a date is not final set ok:0, which shows "expected date", and write what is usual ("عادة بأواخر تموز") or whom to ask.
 const MORE={
 log:[
 {"id":"l261228z","d":"2026-12-28","v":"ev","a":["أصناف جديدة بشو في اليوم","مناسبات وأعياد، مهرجانات وأسواق، سما وفلك، ومسير ودروب. ومنها كسوف الشمس الكبير بآب."],"e":["New kinds of events","Occasions, festivals and markets, sky watching, and hikes. Among them the big solar eclipse in August."]},
