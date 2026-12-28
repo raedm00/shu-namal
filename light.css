@@ -178,3 +178,4 @@ header .in{padding-bottom:46px}
 .hja button{background:var(--card)!important;color:inherit!important;border:1.5px solid var(--line)}.hja button[aria-pressed=true]{background:#7d2aa0!important;color:#fff!important;border-color:#7d2aa0}
 /* quiz consent */
 .wd .qok{display:flex!important;gap:10px;align-items:flex-start;margin:10px 0;font-size:15px;line-height:1.6}.qok #qag{width:26px!important;min-width:26px;height:26px;min-height:26px;flex:none;margin:3px 0 0;padding:0}.qok span{flex:1;min-width:0}.lgl p{overflow-wrap:anywhere}
+.ind{font-size:13px;color:var(--soft);margin:16px 0 0;padding-top:10px;border-top:1px solid var(--line,#0002);line-height:1.6}
