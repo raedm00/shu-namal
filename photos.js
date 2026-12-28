@@ -1,5 +1,15 @@
 // Wikimedia Commons photos, resized. id: [photographer, licence, licence url, source page, original title]
 const PHOTOS={
+"gxr_zurbian":["AninnymouseEditor", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Zurbian_Image.jpg", "Zurbian Image"],
+"gxr_saltah":["Rania al-Bahara", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Saltah.jpg", "Saltah"],
+"gxr_fahsa":["غسان السقاف", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Fahsa.jpg", "Fahsa"],
+"gxr_haneeth":["Ser Amantio di Nicolao", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Overhead_view,_haneeth,_Marib_restaurant,_Springfield,_Virginia.jpg", "Overhead view, haneeth, Marib restaurant, Springfield, Virginia"],
+"gxr_shafoot":["غسان السقاف", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Shafoot_with_Vegetables.jpg", "Shafoot with Vegetables"],
+"gxr_masoub":["SharabSalam", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Yemeni_Masoob.jpg", "Yemeni Masoob"],
+"gxr_bintsahn":["Rukn950", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Bint_al_Sahn.png", "Bint al Sahn"],
+"gxr_mulawah":["SharabSalam", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%A8%D8%B2_%D9%85%D9%84%D9%88%D8%AD_(cropped).jpg", "خبز ملوح (cropped)"],
+"gxr_mutabbaq":["Mojackjutaily", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Murtabak.jpg", "Murtabak"],
+"gxr_aseed":["Ovva olfa", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:%D8%B9%D8%B5%D9%8A%D8%AF%D8%A9_%D8%B9%D8%B1%D8%A8%D9%8A.jpg", "عصيدة عربي"],
 "gxr_mansaf":["Fjmustak", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:%D8%B3%D8%AF%D8%B1_%D9%85%D9%86%D8%B3%D9%81_02.jpg", "سدر منسف 02"],
 "gxr_rashouf":["E4024", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Yayla_or_yogurt_soup.jpg", "Yayla or yogurt soup"],
 "gxr_zarb":["فيصل العدناني", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Cooked_zarb_01_(cropped).jpg", "Cooked zarb 01 (cropped)"],

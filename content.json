@@ -1,14 +1,27 @@
 {
- "rev": 1798448273,
+ "rev": 1798449601,
  "app": {
-  "v": 60,
-  "n": "2.33.0",
+  "v": 61,
+  "n": "2.34.0",
   "u": ""
  },
  "only": [
   "events"
  ],
  "log": [
+  {
+   "id": "l261228y",
+   "d": "2026-12-28",
+   "v": "cook",
+   "a": [
+    "أكلات يمنية",
+    "زربيان وسلتة وفحسة وحنيذ وشفوت ومعصوب وبنت الصحن وغيرها، بخطواتها وأوقاتها."
+   ],
+   "e": [
+    "Yemeni dishes",
+    "Zurbian, saltah, fahsa, haneeth, shafoot, masoub, bint al-sahn and more, step by step with times."
+   ]
+  },
   {
    "id": "l261228i",
    "d": "2026-12-28",
