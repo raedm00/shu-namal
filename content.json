@@ -1,5 +1,5 @@
 {
- "rev": 1798444733,
+ "rev": 1798445342,
  "app": {
   "v": 57,
   "n": "2.31.4",
@@ -9,6 +9,19 @@
   "events"
  ],
  "log": [
+  {
+   "id": "l261228h",
+   "d": "2026-12-28",
+   "v": "home",
+   "a": [
+    "كل شي حسب دولتك",
+    "إذا فتحت التطبيق برا الأردن، الاقتراحات والأخبار و«فاجئني» من دولتك، ومعها دورات بتزبط من أي مكان."
+   ],
+   "e": [
+    "Everything for your country",
+    "Outside Jordan, the suggestions, news and surprise ideas come from your country, plus courses that work from anywhere."
+   ]
+  },
   {
    "id": "l261228g",
    "d": "2026-12-28",
@@ -89,6 +102,7 @@
   },
   {
    "id": "l261228a",
+   "jo": 1,
    "d": "2026-12-28",
    "v": "prog",
    "s": {
