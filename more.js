@@ -3,6 +3,7 @@
 // log: news about the app itself. v: view to open, s: choices to set in that view.
 const MORE={
 log:[
+{"id":"l261228e","d":"2026-12-28","v":"prog","a":["فلسطين من عكا للخليل","40 مكان جديد: أسواق وجوامع ومتاحف وورش وحدائق وألعاب."],"e":["Palestine from Acre to Hebron","40 new places: markets, mosques, museums, workshops, parks and games."]},
 {"id":"l261228d","d":"2026-12-28","v":"prog","a":["لبنان وسوريا أكبر","55 مكان جديد: غابات وشلالات وقلاع وأسواق وحدائق وصالات لعب."],"e":["More of Lebanon and Syria","55 new places: forests, waterfalls, castles, markets, parks and play halls."]},
 {"id":"l261228c","d":"2026-12-28","v":"know","a":["صار للتطبيق صوت","نغمات خفيفة لما تختار، وأصوات للصح والغلط بالتحدي. بتسكّرها من زر السماعة فوق."],"e":["The app has sounds","Soft tones when you tap, and right or wrong sounds in the challenge. Turn them off with the speaker button at the top."]},
 {"id":"l261228b","d":"2026-12-28","v":"prog","a":["وين ما كنت، شو في حواليك","التطبيق بيعرف دولتك وبيعرضلك أماكنها. 105 أماكن جديدة بالخليج ومصر وسوريا ولبنان والعراق وفلسطين."],"e":["Wherever you are","The app finds your country and shows its places. 105 new ones in the Gulf, Egypt, Syria, Lebanon, Iraq and Palestine."]},
